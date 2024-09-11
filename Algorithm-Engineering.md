@@ -22,24 +22,23 @@ In this course, we will study, design, and analyze advanced algorithms and data 
 
 Every lecture will follow a problem-driven approach that starts from a real software-design problem, abstracts it in a combinatorial way (suitable for an algorithmic investigation), and then introduces algorithms aimed at minimizing the use of some computational resources like time, space, communication, I/O, energy, etc. Some of these solutions will be discussed also at an experimental level, in order to introduce proper engineering and tuning tools for algorithmic development.
 
-===== Week Schedule of the Lectures =====
+## Week Schedule of the Lectures
+The course consists of 2 hours of lectures in the first three days of the week, from 9 AM to 11 AM.
 
-^           Week Schedule           ^^^
-^  Day  ^  Time Slot  ^  Room  ^
-| Monday  |  9:00 - 11:00  | Room Fib C | 
-| Tuesday  |  9:00 - 11:00  | Room Fib C1 | 
-| Wednesday  |  9:00 - 11:00  | Room Fib C1 | 
+- Monday:  9:00 - 11:00, Room Fib C 
+- Tuesday: 9:00 - 11:00, Room Fib C1 
+- Wednesday:  9:00 - 11:00, Room Fib C1 
 
-
-====== Exam ====== 
+## Exam  
 
 The exam will consist of a written test including two parts: **exercises and "oral" questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
 
-The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are the ones indicated in the calendar on ESAMI. In the case that the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
+The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
 
 
-^ Dates ^ Room ^ Text ^ Notes ^
-| 00/00/2024, start at 00:00 | room 00 | text, results |  |
+The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
+
+- 00/00/2024, start at 00:00, room 00: text, results.
 
 ====== Background and Notes of the Course ====== 
 
