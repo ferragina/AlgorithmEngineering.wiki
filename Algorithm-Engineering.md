@@ -1,5 +1,3 @@
-# Algorithm Engineering 
-
 **Teacher**: <a href="http://www.di.unipi.it/~ferragin/">Paolo Ferragina</a>
 
 **CFU:** 9 (first semester). 
