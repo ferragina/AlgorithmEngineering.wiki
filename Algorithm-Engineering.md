@@ -1,3 +1,7 @@
+This is the material for the course "Algorithms and Data structures for Data-intensive Applications" at the University of Pisa
+
+## General infos
+
 **Teacher**: <a href="http://www.di.unipi.it/~ferragin/">Paolo Ferragina</a>
 
 **CFU:** 9 (first semester). 
