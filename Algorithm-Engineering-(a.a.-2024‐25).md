@@ -1,4 +1,4 @@
-This is the material for the course "Algorithms and Data structures for Data-intensive Applications" taught in the master programme in [Computer Science and Networking](https://didattica.di.unipi.it/en/laurea-magistrale-in-informatica-e-networking/), held at the Department of Computer Science of the University of Pisa
+This is the material for the course "Algorithms Engineering" taught (since 2009, see the historical [Algorithm Engineering's original page](http://didawiki.di.unipi.it/doku.php/magistraleinformaticanetworking/ae/start)) in the master programme in [Computer Science and Networking](https://didattica.di.unipi.it/en/laurea-magistrale-in-informatica-e-networking/), held at the Department of Computer Science of the University of Pisa
 
 ## General infos
 
