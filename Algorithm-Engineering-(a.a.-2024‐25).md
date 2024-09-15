@@ -2,7 +2,7 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 ## General infos
 
-**Teacher**: <a href="http://www.di.unipi.it/~ferragin/">Paolo Ferragina</a>
+**Teacher**: <a href="https://www.santannapisa.it/en/paolo-ferragina">Paolo Ferragina</a>
 
 **CFU:** 9 (first semester). 
 
