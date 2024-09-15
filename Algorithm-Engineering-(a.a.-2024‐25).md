@@ -69,7 +69,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
   </tbody>
 </table>
 
-^ Date ^ Lecture ^ Biblio ^
+## Garbage to be moved in the topics of Lectures
+
 |  | Introduction to the course. The definition of Algorithm and time/space complexity. Models of computation: RAM, 2-level memory. An example of algorithm analysis (time, space and I/Os): the sum of n numbers. | Chap. 01 of the book. \\ Read [[https://en.wikipedia.org/wiki/B-tree|note 1]] and [[https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf|note 2]] on B-trees. |
 |   | //Students are warmly invited to read Chapter 2 of the book to refresh their notions about time complexity evaluation// |  |
 |  | Another example of I/Os-analysis: binary search. The B-tree (or B+-tree) data structure: searching and updating a big set of sorted keys. The role of the Virtual Memory system. RAM algorithm for Permuting. The question: sorting vs permuting, comments on the time and I/O bounds.     | Chap. 05 of the book. |
