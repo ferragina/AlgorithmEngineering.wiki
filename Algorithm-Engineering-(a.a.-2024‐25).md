@@ -57,7 +57,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
     <tr>
       <th scope="col">Date</th>
       <th scope="col">Topic</th>
-      <th scope="col">Notes</th>
+      <th scope="col">Notes and Refs</th>
     </tr>
   </thead>
   <tbody>
