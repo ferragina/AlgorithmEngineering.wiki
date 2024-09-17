@@ -66,10 +66,18 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array.</td>
       <td>Chap. 1</td>
     </tr>
-    <tr>
-      <th scope="row">17/09/2024</th>
-      <td>....</td>
-      <td>....</td>
+
+<tr>
+      <th scope="row">17/09/24</th>
+      <td>Some example of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system, a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
+      <td>Sect. 5.1, 5.1.1. Read B-tree [B-tree](https://en.wikipedia.org/wiki/B-tree) and [B-tree](https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf).</td>
+    </tr>
+ 
+
+<tr>
+      <th scope="row"> </th>
+      <td>Students are warmly invited to refresh their know-how about: Divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees. </td>
+      <td>Lecture 2, 9 and 10 of [Demaine's lecture](http://videolectures.net/mit6046jf05_introduction_algorithms/)</td>
     </tr>
 
   </tbody>
