@@ -88,7 +88,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">18/09/24</th>
+      <th scope="row"></th>
       <td> </td>
       <td></td>
 </tr>
