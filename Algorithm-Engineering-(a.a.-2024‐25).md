@@ -76,7 +76,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <th scope="row"> </th>
       <td>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees. </td>
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
-    </tr>
+</tr>
 <tr>
       <th scope="row">18/09/24</th>
       <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. Multi-way mergesort: algorithm and I/O-analysis. </td>
