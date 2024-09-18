@@ -84,8 +84,15 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">23/09/24</th>
-      <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.</td>
-      <td>Sect. 5.1.3, 5.2 and 5.2.1. </n><b>EXTRA</b> is the lower bound on permuting (5.2.2). </td>
+      <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.
+      <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
+      </td>
+      <td>Sect. 5.1.3, 5.2 and 5.2.1.</td>
+</tr>
+<tr>
+      <th scope="row"></th>
+      <td></td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row"></th>
