@@ -79,13 +79,13 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">18/09/24</th>
-      <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. Multi-way mergesort: algorithm and I/O-analysis. </td>
-      <td>Sect. 5.1.1, 5.1.2, 5.1.3</td>
+      <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
+      <td>Sect. 5.1.1, 5.1.2.</td>
 </tr>
 <tr>
-      <th scope="row"></th>
-      <td></td>
-      <td></td>
+      <th scope="row">23/09/24</th>
+      <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.</td>
+      <td>Sect. 5.1.3, 5.2 and 5.2.1. EXTRA is lower bound on permuting (5.2.2). </td>
 </tr>
 <tr>
       <th scope="row"></th>
@@ -98,7 +98,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-Lower bound for sorting: comparisons and I/Os. The case of D>1 disks: non-optimality of multi-way MergeSort, the disk-striping technique.
+ 
 
 |  |  \\ **EXTRA:** Lower bound for permuting (sect 5.2.2).   | Chap. 05 of the book |
 |  | Quicksort: recap on best-case, worst-case. Quicksort: Average-case with analysis. Selection of kth ranked item in linear average time (with proof). 3-way partition for better in-memory quicksort. Bounded Quicksort. Multi-way Quicksort: definition, design, and I/O-complexity. | Chap. 05 of the book |
