@@ -85,7 +85,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">23/09/24</th>
       <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.</td>
-      <td>Sect. 5.1.3, 5.2 and 5.2.1. </n></n><b>EXTRA</b> is the lower bound on permuting (5.2.2). </td>
+      <td>Sect. 5.1.3, 5.2 and 5.2.1. </n><b>EXTRA</b> is the lower bound on permuting (5.2.2). </td>
 </tr>
 <tr>
       <th scope="row"></th>
@@ -98,9 +98,6 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
- 
-
-|  |  \\ **EXTRA:** Lower bound for permuting (sect 5.2.2).   | Chap. 05 of the book |
 |  | Quicksort: recap on best-case, worst-case. Quicksort: Average-case with analysis. Selection of kth ranked item in linear average time (with proof). 3-way partition for better in-memory quicksort. Bounded Quicksort. Multi-way Quicksort: definition, design, and I/O-complexity. | Chap. 05 of the book |
 |  | Selection of k-1 "good pivot" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. | Chap. 05 and Chap. 03 of the book |
 |  | Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling. Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
