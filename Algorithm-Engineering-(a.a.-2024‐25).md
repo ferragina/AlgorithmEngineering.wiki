@@ -74,7 +74,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
     </tr>
 <tr>
       <th scope="row"> </th>
-      <td>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees. </td>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees.</i> </td>
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
@@ -85,7 +85,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">23/09/24</th>
       <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.</td>
-      <td>Sect. 5.1.3, 5.2 and 5.2.1. EXTRA is lower bound on permuting (5.2.2). </td>
+      <td>Sect. 5.1.3, 5.2 and 5.2.1. </n></n><b>EXTRA</b> is the lower bound on permuting (5.2.2). </td>
 </tr>
 <tr>
       <th scope="row"></th>
