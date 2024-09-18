@@ -80,7 +80,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">18/09/24</th>
       <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
-      <td>Sect. 5.1.1, 5.1.2.</td>
+      <td>Sect. 5.1.1, 5.1.2, and 5.4 (no Greed Sort).</td>
 </tr>
 <tr>
       <th scope="row">23/09/24</th>
