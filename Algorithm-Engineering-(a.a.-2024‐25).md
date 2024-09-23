@@ -27,7 +27,7 @@ The course consists of 2 hours of lectures in the first three days of the week, 
 
 - Monday:  9:00 - 11:00, Room Fib C 
 - Tuesday: 9:00 - 11:00, Room Fib C1 
-- Wednesday:  9:00 - 11:00, Room Fib C1 
+- Wednesday:  9:00 - 11:00, Room Fib C
 
 ## Exam  
 
