@@ -90,9 +90,9 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Sect. 5.1.3, 5.2 and 5.2.1.</td>
 </tr>
 <tr>
-      <th scope="row"></th>
-      <td></td>
-      <td></td>
+      <th scope="row">25/09/24</th>
+      <td>Quicksort: recap on best-case, worst-case. Quicksort: Average-case with analysis. 3-way partition for better in-memory quicksort. Bounded Quicksort. </td>
+      <td>Sect. 5.3, 5.3.1, 5.3.2, 5.3.3</td>
 </tr>
 <tr>
       <th scope="row"></th>
@@ -105,7 +105,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Quicksort: recap on best-case, worst-case. Quicksort: Average-case with analysis. Selection of kth ranked item in linear average time (with proof). 3-way partition for better in-memory quicksort. Bounded Quicksort. Multi-way Quicksort: definition, design, and I/O-complexity. | Chap. 05 of the book |
+|  | Selection of kth ranked item in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. | Chap. 05 of the book |
 |  | Selection of k-1 "good pivot" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. | Chap. 05 and Chap. 03 of the book |
 |  | Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling. Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
 |  | More on Treaps: update (insert, delete, split, merge) operations  (with time complexity and proofs). | Study Theorems and Lemmas in Treaps' notes. |
