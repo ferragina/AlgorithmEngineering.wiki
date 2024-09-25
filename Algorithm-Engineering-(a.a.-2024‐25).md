@@ -91,7 +91,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">25/09/24</th>
-      <td>Quicksort: recap on best-case, worst-case. Quicksort: Average-case with analysis. 3-way partition for better in-memory quicksort. Bounded Quicksort. </td>
+      <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. </td>
       <td>Sect. 5.3, 5.3.1, 5.3.2, 5.3.3</td>
 </tr>
 <tr>
