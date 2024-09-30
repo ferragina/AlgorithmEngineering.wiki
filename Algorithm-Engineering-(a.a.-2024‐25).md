@@ -95,9 +95,14 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Sect. 5.3, 5.3.1, 5.3.2, 5.3.3</td>
 </tr>
 <tr>
-      <th scope="row"></th>
-      <td> </td>
-      <td></td>
+      <th scope="row">30/09/24</th>
+      <td>Selection of kth ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. </td>
+      <td>Sect. 5.3.4</td>
+</tr>
+<tr>
+      <th scope="row">01/10/24</th>
+      <td>Proof of the expected time complexity of Multi-way Quicksort.</td>
+      <td>Sect. 5.3.4</td>
 </tr>
 
   </tbody>
@@ -105,8 +110,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Selection of kth ranked item in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. | Chap. 05 of the book |
-|  | Selection of k-1 "good pivot" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. | Chap. 05 and Chap. 03 of the book |
+|  |  Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. | Chap. 05 and Chap. 03 of the book |
 |  | Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling. Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
 |  | More on Treaps: update (insert, delete, split, merge) operations  (with time complexity and proofs). | Study Theorems and Lemmas in Treaps' notes. |
 |  | Randomized data structures: Skip lists (with proofs and comments on time-space complexity and I/Os).  String sorting: comments on the difficulty of the problem on disk, lower bound. | See Demaine's lecture [[http://videolectures.net/mit6046jf05_demaine_lec12/|num. 12]] on skip lists. String sorting in Chap. 07 of the book. |
