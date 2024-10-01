@@ -101,8 +101,13 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">01/10/24</th>
-      <td>Proof of the expected time complexity of Multi-way Quicksort.</td>
-      <td>Sect. 5.3.4</td>
+      <td>Proof of the expected time complexity of Multi-way Quicksort. Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length.</td>
+      <td>Sect. 5.3.4, 3.1 and 3.2</td>
+</tr>
+<tr>
+      <th scope="row">02/10/24</th>
+      <td>Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling.</td>
+      <td>Sect. 3.3</td>
 </tr>
 
   </tbody>
@@ -110,8 +115,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  |  Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. | Chap. 05 and Chap. 03 of the book |
-|  | Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling. Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
+|  |  Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
 |  | More on Treaps: update (insert, delete, split, merge) operations  (with time complexity and proofs). | Study Theorems and Lemmas in Treaps' notes. |
 |  | Randomized data structures: Skip lists (with proofs and comments on time-space complexity and I/Os).  String sorting: comments on the difficulty of the problem on disk, lower bound. | See Demaine's lecture [[http://videolectures.net/mit6046jf05_demaine_lec12/|num. 12]] on skip lists. String sorting in Chap. 07 of the book. |
 |  | LSD-radix sort with proof of time complexity and correctness. MSD-radix sort and the trie data structure.   | Chap. 07 of the book. |
