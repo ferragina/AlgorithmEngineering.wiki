@@ -107,7 +107,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">02/10/24</th>
       <td>Reservoir sampling: Algorithm and proofs. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
-      <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
+      <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 
   </tbody>
