@@ -106,8 +106,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">02/10/24</th>
-      <td>Reservoir sampling: Algorithm and proofs. Exercises on Random Sampling.</td>
-      <td>Sect. 3.3</td>
+      <td>Reservoir sampling: Algorithm and proofs. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
+      <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 
   </tbody>
@@ -115,9 +115,11 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  |  Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf|Notes]] on Treaps. |  
+Exercises on Random Sampling.
+
+|  |  Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[]] on Treaps. |  
 |  | More on Treaps: update (insert, delete, split, merge) operations  (with time complexity and proofs). | Study Theorems and Lemmas in Treaps' notes. |
-|  | Randomized data structures: Skip lists (with proofs and comments on time-space complexity and I/Os).  String sorting: comments on the difficulty of the problem on disk, lower bound. | See Demaine's lecture [[http://videolectures.net/mit6046jf05_demaine_lec12/|num. 12]] on skip lists. String sorting in Chap. 07 of the book. |
+|  | RString sorting: comments on the difficulty of the problem on disk, lower bound. |  String sorting in Chap. 07 of the book. |
 |  | LSD-radix sort with proof of time complexity and correctness. MSD-radix sort and the trie data structure.   | Chap. 07 of the book. |
 |  | Multi-key Quicksort: algorithm and analysis. Ternary search tree. Exercises. |  | 
 |  | Interpolation Search. Fast set intersection, various solutions: scan, sorted merge, binary search, mutual partition. A lower bound on the number of comparisons. | Chap. 06 of the book. See sect. 9.3 for interpolation search.| 
