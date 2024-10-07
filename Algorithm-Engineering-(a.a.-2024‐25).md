@@ -109,17 +109,20 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Reservoir sampling: Algorithm and proofs. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
+<tr>
+      <th scope="row">07/10/24</th>
+      <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
+      <td>Notes</a></td>
+</tr>
 
   </tbody>
 </table>
 
 ## Garbage to be moved in the topics of Lectures
 
-Exercises on Random Sampling.
+Exercises on Random Sampling + Treaps
 
-|  |  Randomized data structures: Treaps with their query (search a key, 3-sided range query). | Chap. 03 of the book. [[]] on Treaps. |  
-|  | More on Treaps: update (insert, delete, split, merge) operations  (with time complexity and proofs). | Study Theorems and Lemmas in Treaps' notes. |
-|  | RString sorting: comments on the difficulty of the problem on disk, lower bound. |  String sorting in Chap. 07 of the book. |
+|  | String sorting: comments on the difficulty of the problem on disk, lower bound. |  String sorting in Chap. 07 of the book. |
 |  | LSD-radix sort with proof of time complexity and correctness. MSD-radix sort and the trie data structure.   | Chap. 07 of the book. |
 |  | Multi-key Quicksort: algorithm and analysis. Ternary search tree. Exercises. |  | 
 |  | Interpolation Search. Fast set intersection, various solutions: scan, sorted merge, binary search, mutual partition. A lower bound on the number of comparisons. | Chap. 06 of the book. See sect. 9.3 for interpolation search.| 
