@@ -114,6 +114,11 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
       <td>Notes</a></td>
 </tr>
+<tr>
+      <th scope="row">08/10/24</th>
+      <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
+      <td>Chap. 7</a></td>
+</tr>
 
   </tbody>
 </table>
@@ -122,9 +127,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 Exercises on Random Sampling + Treaps
 
-|  | String sorting: comments on the difficulty of the problem on disk, lower bound. |  String sorting in Chap. 07 of the book. |
 |  | LSD-radix sort with proof of time complexity and correctness. MSD-radix sort and the trie data structure.   | Chap. 07 of the book. |
-|  | Multi-key Quicksort: algorithm and analysis. Ternary search tree. Exercises. |  | 
+|  |  Exercises. |  | 
 |  | Interpolation Search. Fast set intersection, various solutions: scan, sorted merge, binary search, mutual partition. A lower bound on the number of comparisons. | Chap. 06 of the book. See sect. 9.3 for interpolation search.| 
 |  | //Students are warmly invited to refresh their know-how about:// hash functions and their properties; hashing with chaining. | Lectures 7 of [[http://videolectures.net/mit6046jf05_introduction_algorithms/|Demaine-Leiserson's course]] at MIT | 
 |  | Fast set intersection: Exponential jumps, and two-level scan.  Hashing and dictionary problem: direct addressing, simple hash functions, hashing with chaining. Global rebuilding technique. | Chap. 08 of the book. |
