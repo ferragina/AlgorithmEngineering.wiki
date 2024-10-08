@@ -117,7 +117,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">08/10/24</th>
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
-      <td>Chap. 7</a></td>
+      <td>Sect. 7.1 and 7.3</a></td>
 </tr>
 
   </tbody>
