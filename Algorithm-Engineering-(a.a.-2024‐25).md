@@ -119,6 +119,11 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
       <td>Sect. 7.1 and 7.3</a></td>
 </tr>
+<tr>
+      <th scope="row">09/10/24</th>
+      <td>String sorting: LSD-radix sort, MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
+      <td>Sect. 7.2</a></td>
+</tr>
 
   </tbody>
 </table>
