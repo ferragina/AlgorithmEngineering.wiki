@@ -127,9 +127,13 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">14/10/24</th>
       <td>Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries, two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
-      <td>sect. 9.1, 9.4, 9.5).</a></td>
+      <td>sect. 9.1, 9.4, 9.5.</a></td>
 </tr>
-
+<tr>
+      <th scope="row">15/10/24</th>
+      <td>Interpolation search and doubling/exponential search, with time and space analysis. Intersection problem: merge-based solution, binarySearch-based solution, and their analysis. Lower bound on the intersection problem. </td>
+      <td>sect. 9.3, 6.1 and 6.2.</a></td>
+</tr>
   </tbody>
 </table>
 
