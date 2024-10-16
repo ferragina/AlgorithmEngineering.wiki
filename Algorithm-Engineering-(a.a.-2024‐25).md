@@ -112,46 +112,56 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">07/10/24</th>
       <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
-      <td>Notes</a></td>
+      <td>See notes previous lecture</td>
 </tr>
 <tr>
       <th scope="row">08/10/24</th>
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
-      <td>Sect. 7.1 and 7.3</a></td>
+      <td>Sect. 7.1 and 7.3</td>
 </tr>
 <tr>
       <th scope="row">09/10/24</th>
       <td>String sorting: LSD-radix sort, MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
-      <td>Sect. 7.2</a></td>
+      <td>Sect. 7.2</td>
 </tr>
 <tr>
       <th scope="row">14/10/24</th>
       <td>Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries, two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
-      <td>sect. 9.1, 9.4, 9.5.</a></td>
+      <td>sect. 9.1, 9.4, 9.5.</td>
 </tr>
 <tr>
       <th scope="row">15/10/24</th>
       <td>Interpolation search and doubling/exponential search, with time and space analysis. Intersection problem: merge-based solution, binarySearch-based solution, and their analysis. Lower bound on the intersection problem. </td>
-      <td>sect. 9.3, 6.1 and 6.2.</a></td>
+      <td>sect. 9.3, 6.1 and 6.2.</td>
 </tr>
+<tr>
+      <th scope="row">16/10/24</th>
+      <td>More on the intersection problem: mutual partitioning, doubling, two-level scan. </td>
+      <td>Sect. 6.3 and 6.4</td>
+</tr>
+
   </tbody>
 </table>
 
 ## Garbage to be moved in the topics of Lectures
 
-Exercises on Random Sampling + Treaps + two-level indexing
+|  | Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis.\\ **EXTRA:** Use of the LCP array to achieve p + log n in the substring search (after Lemma 10.1, up to Lemma 10.2)  | Chap. 10 of the book: lemma 10.1 and sect. 10.2.3 (but no "The skew algorithm", no "The Scan-based algorithm"). |
 
-|  | Interpolation Search. Doubling search. Fast set intersection, various solutions: scan, sorted merge, binary search, mutual partition. A lower bound on the number of comparisons. | Chap. 06 of the book. See sect. 9.3 for interpolation search.| 
+|  | Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. Exercises | Sect. 10.4.4 (text mining) |
+
+
+
+Exercises on Random Sampling + Treaps + two-level indexing (prefix) + intersection + interpolation search 
+
 |  | //Students are warmly invited to refresh their know-how about:// hash functions and their properties; hashing with chaining. | Lectures 7 of [[http://videolectures.net/mit6046jf05_introduction_algorithms/|Demaine-Leiserson's course]] at MIT | 
-|  | Fast set intersection: Exponential jumps, and two-level scan.  Hashing and dictionary problem: direct addressing, simple hash functions, hashing with chaining. Global rebuilding technique. | Chap. 08 of the book. |
+|  | Hashing and dictionary problem: direct addressing, simple hash functions, hashing with chaining. Global rebuilding technique. | Chap. 08 of the book. |
 |  | Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. | All theorems with proof, except Theo 8.3 without proof (only the statement). |
 |  | Cuckoo hashing (with all proofs). | Don't read Perfect Hash (hence no sect. 8.4). |
 |  | Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Exercises. |  |
 |  | Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs). Application of Bloom Filters to DBs and P2P. \\ **EXTRA:** Lower bound on BF space | No compressed BF.  |
 
 |  | **MIDTERM exam in room ** | .|
-|  | Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis.\\ **EXTRA:** Use of the LCP array to achieve p + log n in the substring search (after Lemma 10.1, up to Lemma 10.2)  | Chap. 10 of the book: lemma 10.1 and sect. 10.2.3 (but no "The skew algorithm", no "The Scan-based algorithm"). |
-|  | Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. Exercises | Sect. 10.4.4 (text mining) |
+
 |  | Review of the Midterm exam |  |
 |  | Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. The codes Rice, PForDelta.  | Chap. 11 of the book. |
 |  | Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.  |  |
