@@ -139,6 +139,11 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>More on the intersection problem: mutual partitioning, doubling, two-level scan. </td>
       <td>Sect. 6.3 and 6.4</td>
 </tr>
+<tr>
+      <th scope="row">17/10/24</th>
+      <td>Exercises. </td>
+      <td></td>
+</tr>
 
   </tbody>
 </table>
