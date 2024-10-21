@@ -150,9 +150,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
 </tr>
       <th scope="row"></th>
-      <td>Students are warmly invited to refresh their know-how about: hash functions and their properties; hashing with chaining.  
-</td>
-      <td>Lectures 7 of <a href="ttp://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine-Leiserson's course</a></td>
+      <td>Students are warmly invited to refresh their know-how about: hash functions and their properties; hashing with chaining.</td>
+      <td>Lectures 7 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine-Leiserson's course</a></td>
 </tr>
 
 </tbody>
