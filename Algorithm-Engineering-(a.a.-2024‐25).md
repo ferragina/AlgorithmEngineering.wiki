@@ -152,7 +152,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <th scope="row"></th>
       <td>Students are warmly invited to refresh their know-how about: hash functions and their properties; hashing with chaining.  
 </td>
-      <td>Lectures 7 of [Demaine-Leiserson's course](http://videolectures.net/mit6046jf05_introduction_algorithms/)</td>
+      <td>Lectures 7 of <a href="ttp://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine-Leiserson's course</a></td>
 </tr>
 
 </tbody>
