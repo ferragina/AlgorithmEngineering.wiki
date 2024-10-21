@@ -144,21 +144,22 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Exercises. </td>
       <td></td>
 </tr>
+<tr>
+      <th scope="row">21/10/24</th>
+      <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in linear time, with example. Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. </td>
+      <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
+</tr>
+      <th scope="row"></th>
+      <td>Students are warmly invited to refresh their know-how about: hash functions and their properties; hashing with chaining. Lectures 7 of [Demaine-Leiserson's course](http://videolectures.net/mit6046jf05_introduction_algorithms/) | 
+</td>
+      <td>  </td>
+</tr>
 
-  </tbody>
+</tbody>
 </table>
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis.\\ **EXTRA:** Use of the LCP array to achieve p + log n in the substring search (after Lemma 10.1, up to Lemma 10.2)  | Chap. 10 of the book: lemma 10.1 and sect. 10.2.3 (but no "The skew algorithm", no "The Scan-based algorithm"). |
-
-|  | Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. Exercises | Sect. 10.4.4 (text mining) |
-
-
-
-Exercises on Random Sampling + Treaps + two-level indexing (prefix) + intersection + interpolation search 
-
-|  | //Students are warmly invited to refresh their know-how about:// hash functions and their properties; hashing with chaining. | Lectures 7 of [[http://videolectures.net/mit6046jf05_introduction_algorithms/|Demaine-Leiserson's course]] at MIT | 
 |  | Hashing and dictionary problem: direct addressing, simple hash functions, hashing with chaining. Global rebuilding technique. | Chap. 08 of the book. |
 |  | Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. | All theorems with proof, except Theo 8.3 without proof (only the statement). |
 |  | Cuckoo hashing (with all proofs). | Don't read Perfect Hash (hence no sect. 8.4). |
