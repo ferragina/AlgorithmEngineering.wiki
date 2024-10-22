@@ -170,6 +170,11 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td> </td>
 </tr>
 <tr>
+      <th scope="row">31/10/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
       <th scope="row">04/11/24</th>
       <td> </td>
       <td> </td>
