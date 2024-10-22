@@ -38,7 +38,7 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
-- 00/00/2024, start at 00:00, room 00: text, results.
+- 11/11/2024, start at 09:00, rooms C and C1, MIDTERM: text, results.
 
 
 ## Background and Notes of the Course
@@ -154,9 +154,41 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, global rebuilding technique, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
-
-
-
+<tr>
+      <th scope="row">28/10/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">29/10/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">30/10/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">04/11/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">05/11/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">06/11/24</th>
+      <td> </td>
+      <td> </td>
+</tr>
+<tr>
+      <th scope="row">11/11/24</th>
+      <td> MIDTERM EXAM in Rooms C and C1 </td>
+      <td> </td>
+</tr>
 </tbody>
 </table>
 
