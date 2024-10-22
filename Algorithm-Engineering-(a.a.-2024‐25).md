@@ -149,17 +149,19 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in linear time, with example. Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. </td>
       <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
 </tr>
-      <th scope="row"></th>
-      <td>Students are warmly invited to refresh their know-how about: hash functions and their properties; hashing with chaining.</td>
-      <td>Lectures 7 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine-Leiserson's course</a></td>
+<tr>
+      <th scope="row">22/10/24</th>
+      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, global rebuilding technique, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
+      <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
+
+
 
 </tbody>
 </table>
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Hashing and dictionary problem: direct addressing, simple hash functions, hashing with chaining. Global rebuilding technique. | Chap. 08 of the book. |
 |  | Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. | All theorems with proof, except Theo 8.3 without proof (only the statement). |
 |  | Cuckoo hashing (with all proofs). | Don't read Perfect Hash (hence no sect. 8.4). |
 |  | Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Exercises. |  |
