@@ -156,8 +156,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">28/10/24</th>
-      <td> </td>
-      <td> </td>
+      <td>Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. </td>
+      <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
       <th scope="row">29/10/24</th>
@@ -199,7 +199,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. | All theorems with proof, except Theo 8.3 without proof (only the statement). |
+|  |  |
 |  | Cuckoo hashing (with all proofs). | Don't read Perfect Hash (hence no sect. 8.4). |
 |  | Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Exercises. |  |
 |  | Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs). Application of Bloom Filters to DBs and P2P. \\ **EXTRA:** Lower bound on BF space | No compressed BF.  |
