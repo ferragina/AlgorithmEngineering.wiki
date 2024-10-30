@@ -162,12 +162,12 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">29/10/24</th>
       <td>Cuckoo hashing (with all proofs).</td>
-      <td>Don't read Perfect Hash (hence no sect. 8.4).</td>
+      <td>Sect 8.5.</td>
 </tr>
 <tr>
       <th scope="row">30/10/24</th>
-      <td> </td>
-      <td> </td>
+      <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
+      <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
 <tr>
       <th scope="row">31/10/24</th>
@@ -199,8 +199,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Exercises. |  |
-|  | Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs). Application of Bloom Filters to DBs and P2P. \\ **EXTRA:** Lower bound on BF space | No compressed BF.  |
+|  |  Exercises. |  |
+|  |  Application of Bloom Filters to DBs and P2P. \\ **EXTRA:**  | No compressed BF.  |
 
 |  | **MIDTERM exam in room ** | .|
 
