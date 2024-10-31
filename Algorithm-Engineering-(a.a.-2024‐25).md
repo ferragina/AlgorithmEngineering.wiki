@@ -171,7 +171,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">31/10/24</th>
-      <td> </td>
+      <td>Exercises on midterm topics.</td>
       <td> </td>
 </tr>
 <tr>
