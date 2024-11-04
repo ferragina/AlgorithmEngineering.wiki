@@ -176,7 +176,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">04/11/24</th>
-      <td> </td>
+      <td>Discussion on probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
       <td> </td>
 </tr>
 <tr>
@@ -199,12 +199,6 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  |  Exercises. |  |
-|  |  Application of Bloom Filters to DBs and P2P. \\ **EXTRA:**  | No compressed BF.  |
-
-|  | **MIDTERM exam in room ** | .|
-
-|  | Review of the Midterm exam |  |
 |  | Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. The codes Rice, PForDelta.  | Chap. 11 of the book. |
 |  | Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.  |  |
 |  | Variable-byte code and (s,c)-dense code, with examples. Interpolative code. Various exercises on all integer coders. |  |
