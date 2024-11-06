@@ -186,7 +186,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">06/11/24</th>
-      <td> </td>
+      <td>Exercises on the topics of the midterm exam</td>
       <td> </td>
 </tr>
 <tr>
