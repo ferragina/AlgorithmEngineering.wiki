@@ -199,12 +199,17 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
       <td>Chap. 11</td>
 </tr>
+<tr>
+      <th scope="row">13/11/24</th>
+      <td>Another parameterized code: PForDelta. Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
+      <td></td>
+</tr>
+
 </tbody>
 </table>
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Another parameterized code: PForDelta. Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.  |  |
 |  | Variable-byte code and (s,c)-dense code, with examples. Interpolative code. Various exercises on all integer coders. |  |
 |  | Rank and Select: definition and succinct solution for Rank. Two theorems: one for a compact solution and one for a compressed solution based on Elias-Fano. \\ **EXTRA:** Solution for Select.| Chap. 15 of the book |
 |  | Succinctly encoding of binary trees, and labeled binary trees, with examples. |  |
