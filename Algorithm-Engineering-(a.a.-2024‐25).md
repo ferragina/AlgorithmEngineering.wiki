@@ -192,7 +192,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">11/11/24</th>
       <td> MIDTERM EXAM in Rooms C and C1 </td>
-      <td><a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">Text</a> and <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a></td>
+      <td><a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">Text</a> and <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a></td>
 </tr>
 <tr>
       <th scope="row">12/11/24</th>
