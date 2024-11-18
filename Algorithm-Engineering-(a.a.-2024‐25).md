@@ -206,8 +206,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">18/11/24</th>
-      <td></td>
-      <td></td>
+      <td>Variable-byte code and (s,c)-dense code, with examples. </td>
+      <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
 </tr>
 <tr>
       <th scope="row">19/11/24</th>
@@ -225,7 +225,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Variable-byte code and (s,c)-dense code, with examples. Interpolative code. Various exercises on all integer coders. |  |
+|  | Interpolative code. Various exercises on all integer coders. |  |
 |  | Rank and Select: definition and succinct solution for Rank. Two theorems: one for a compact solution and one for a compressed solution based on Elias-Fano. \\ **EXTRA:** Solution for Select.| Chap. 15 of the book |
 |  | Succinctly encoding of binary trees, and labeled binary trees, with examples. |  |
 |  | Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman, with optimality (proof) and relation to Entropy. Canonical Huffman: construction, properties. Huffman decompression. | Chap. 12 of the book. No PPM. |
