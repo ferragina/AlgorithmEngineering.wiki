@@ -204,6 +204,21 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Another parameterized code: PForDelta. Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
       <td></td>
 </tr>
+<tr>
+      <th scope="row">18/11/24</th>
+      <td></td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">19/11/24</th>
+      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a></td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">20/11/24</th>
+      <td></td>
+      <td></td>
+</tr>
 
 </tbody>
 </table>
