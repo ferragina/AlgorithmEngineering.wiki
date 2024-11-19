@@ -211,8 +211,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">19/11/24</th>
-      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a>: SDSL installation, the int\_vector, vlc\_vector, enc\_vector, and a sketch of bit-vectors and rank/select ops.</td>
-      <td></td>
+      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a>: SDSL installation, the int_vector, vlc_vector, enc_vector, and a sketch of bit-vectors and rank/select ops.</td>
+      <td><a href="https://www.dropbox.com/scl/fi/78oit8hp9z1vw34asqcvo/sdsl_a_gentle_introduction_finale.pdf?rlkey=39ntx2canyk34lone75bm3cdi&dl=0">slides 1-24</a></td>
 </tr>
 <tr>
       <th scope="row">20/11/24</th>
