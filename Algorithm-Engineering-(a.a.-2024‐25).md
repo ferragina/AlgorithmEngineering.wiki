@@ -211,7 +211,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">19/11/24</th>
-      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a></td>
+      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a>: SDSL installation, the int\_vector, vlc\_vector, enc\_vector, and a sketch of bit-vectors and rank/select ops.</td>
       <td></td>
 </tr>
 <tr>
