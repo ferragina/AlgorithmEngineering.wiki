@@ -216,7 +216,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">20/11/24</th>
-      <td></td>
+      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. Python code of the algorithms.
+ </td>
       <td></td>
 </tr>
 
@@ -225,7 +226,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 
 ## Garbage to be moved in the topics of Lectures
 
-|  | Interpolative code. Various exercises on all integer coders. |  |
+|  |  Various exercises on all integer coders. |  |
 |  | Rank and Select: definition and succinct solution for Rank. Two theorems: one for a compact solution and one for a compressed solution based on Elias-Fano. \\ **EXTRA:** Solution for Select.| Chap. 15 of the book |
 |  | Succinctly encoding of binary trees, and labeled binary trees, with examples. |  |
 |  | Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman, with optimality (proof) and relation to Entropy. Canonical Huffman: construction, properties. Huffman decompression. | Chap. 12 of the book. No PPM. |
