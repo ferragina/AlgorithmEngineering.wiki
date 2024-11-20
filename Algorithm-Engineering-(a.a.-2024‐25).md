@@ -216,9 +216,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">20/11/24</th>
-      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. Python code of the algorithms.
- </td>
-      <td></td>
+      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. Python code of the algorithms.</td>
+      <td><a href="https://www.dropbox.com/scl/fi/mxid56u6r3cfof0wdp717/intCodes.py?rlkey=mfia066wa7pd8y1nf8ner7t73&dl=0">Python code</a> and <a href="">slide</a></td>
 </tr>
 
 </tbody>
