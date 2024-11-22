@@ -250,7 +250,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">00/12/24</th>
+      <th scope="row">09/12/24, at 11:00, room C</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
