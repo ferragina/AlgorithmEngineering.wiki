@@ -226,7 +226,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">25/11/24 (afternoon)</th>
-      <td> </td>
+      <td>Exercises on integer codes: Interpolation, (s,c)-dense codes, Elias-Fano. How to implement Rank-Select with Elias-Fano and get compressed space.</td>
       <td></td>
 </tr>
 <tr>
