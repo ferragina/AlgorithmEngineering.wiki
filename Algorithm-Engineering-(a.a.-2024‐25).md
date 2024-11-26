@@ -222,7 +222,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">25/11/24 (morning)</th>
       <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinctly encoding of binary trees. </td>
-      <td>Chap. 15</td>
+      <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
 </tr>
 <tr>
       <th scope="row">25/11/24 (afternoon)</th>
@@ -231,17 +231,17 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">26/11/24</th>
-      <td>How to implement Rank-Select with Elias-Fano and get compressed space.</td>
-      <td></td>
+      <td>How to implement Rank-Select with Elias-Fano and get compressed space. Huffman coding: definition, properties and implementation.</td>
+      <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
 </tr>
 <tr>
       <th scope="row">27/11/24</th>
-      <td> </td>
-      <td></td>
+      <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: definition, properties and implementation, with proofs of performance.</td>
+      <td>Sect. 12.1.1, 12.2 all (no 12.5) </td>
 </tr>
 <tr>
       <th scope="row">02/12/24</th>
-      <td> </td>
+      <td></td>
       <td></td>
 </tr>
 <tr>
