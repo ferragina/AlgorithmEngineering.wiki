@@ -231,7 +231,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">26/11/24</th>
-      <td>How to implement Rank-Select with Elias-Fano and get compressed space. Huffman coding: definition, properties and implementation.</td>
+      <td>How to implement Rank-Select with Elias-Fano and get compressed space. Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman (no proof of optimality) and relation to Entropy. Huffman coding: definition, properties and implementation.</td>
       <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
 </tr>
 <tr>
@@ -241,12 +241,12 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">02/12/24</th>
-      <td></td>
-      <td></td>
+      <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77. Exercises</td>
+      <td>Chap. 13 of the book. gzip and LZ77 (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
       <th scope="row">04/12/2024</th>
-      <td> </td>
+      <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
@@ -258,12 +258,3 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tbody>
 </table>
 
-## Garbage to be moved in the topics of Lectures
-
-|  |  Various exercises on all integer coders. |  |
-|  |  Rank-Select based on Elias-Fano. Succinct trees with labels|  |
-|  | Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman, with optimality (proof) and relation to Entropy. Canonical Huffman: construction, properties. Huffman decompression. | Chap. 12 of the book. No PPM. |
-|  | Arithmetic coding: properties, the converter tool. Compression, decompression, and entropy bounds. |  |
-|  | Exercises on Huffman and Arithmetic coding, and on succinct binary trees. |  |
-|  | Dictionary-based compressors: properties and algorithmic structure. LZ77, LZSS, LZ78.  | Chap. 13 of the book. No LZW. {{ :magistraleinformaticanetworking:ae:ae2021:lect_lz77-78_no_lzw_.ppt |Slides}}. | 
-|  | Compressor bzip: MTF, RLE0, Wheeler-code, Burrows-Wheeler Transform. How to construct the BWT via qsort. How to invert the BWT. | Chap. 14 of the book, and {{ :magistraleinformaticanetworking:ae:ae2023:lect_bwt.pptx |slides}}. |
