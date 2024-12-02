@@ -39,6 +39,7 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
 - 11/11/2024, start at 09:00, rooms C and C1, MIDTERM: <a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/uok7nhexcjtcq90h1lu2e/AlgorithmEngineering-2025_res.pdf?rlkey=bup0egnc0k26khcdac45a7xkq&dl=0XXX">results</a>.
+- 09/12/2024, start at 11:00, rooms C, FINAL TERM: text, solution, results.
 
 
 ## Background and Notes of the Course
