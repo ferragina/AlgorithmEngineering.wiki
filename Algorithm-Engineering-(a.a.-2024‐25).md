@@ -241,8 +241,8 @@ The lectures below include also some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">02/12/24</th>
-      <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77. Exercises</td>
-      <td>Chap. 13 of the book. gzip and LZ77 (13.1) but no LZ78 and LZW.</td>
+      <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
+      <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
       <th scope="row">03/12/2024</th>
