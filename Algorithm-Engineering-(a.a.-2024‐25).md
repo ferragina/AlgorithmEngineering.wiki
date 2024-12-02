@@ -245,7 +245,7 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Chap. 13 of the book. gzip and LZ77 (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
-      <th scope="row">04/12/2024</th>
+      <th scope="row">03/12/2024</th>
       <td>Exercises</td>
       <td></td>
 </tr>
