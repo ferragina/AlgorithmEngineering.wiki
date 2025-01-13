@@ -31,23 +31,24 @@ The course consists of 2 hours of lectures in the first three days of the week, 
 
 ## Exam  
 
-The exam will consist of a written test including two parts: **exercises and "oral" questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
+The exam will consist of a written test including two parts: **exercises and theory questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
 
 The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
-
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
 - 11/11/2024, start at 09:00, rooms C and C1, MIDTERM: <a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/uok7nhexcjtcq90h1lu2e/AlgorithmEngineering-2025_res.pdf?rlkey=bup0egnc0k26khcdac45a7xkq&dl=0XXX">results</a>.
 - 09/12/2024, start at 11:00, rooms C, FINAL TERM: <a href="https://www.dropbox.com/scl/fi/2r87qa04lqd0oqoxym5xq/AE_241209.pdf?rlkey=0ecucpuzrrd2m4qcuqlfa1roz&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/nztg2u44l6fypm8heggdw/AE_241209-solution.pdf?rlkey=9b5q9nx42w3d8s69n91mlyoub&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/o9sck0g3rtqi3qujfjv1h/AlgorithmEngineering-2025-finalTerm.pdf?rlkey=3sg4repmbvqwcemate82zzvh1&dl=0">results</a>.
+- 10/01/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/etm3kyaue7rfk5bysz7kq/AE_250110.pdf?rlkey=gq2basgh3dss75h1lrp27y72n&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/ynwp3mhyu845wov6fgrar/AE_250110-solution.pdf?rlkey=d6h11pbi1ifzei3mag3ch55cn&dl=0">solution</a>, <a href="">results</a>.
 
 
 ## Background and Notes of the Course
 
-I strongly suggest refreshing your knowledge about basic Algorithms and Data Structures by looking at the well-known book <a href="https://mitpress.mit.edu/books/introduction-algorithms-third-edition">Introduction to Algorithms, Cormen-Leiserson-Rivest-Stein (third edition)</a>. Specifically, I suggest you look at the chapters 2, 3, 4, 6, 7, 8, 10, 11 (no perfect hash), 12 (no randomly built), 15 (no optimal BST), 18, 22 (no strongly connected components). Also, you could look at the <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Video Lectures, by Erik Demaine and Charles Leiserson</a>, specifically Lectures 1-7, 9-10, and 15-17.
+I strongly suggest refreshing your knowledge about basic Algorithms and Data Structures by looking at the well-known book <a href="https://mitpress.mit.edu/books/introduction-algorithms-third-edition">Introduction to Algorithms, Cormen-Leiserson-Rivest-Stein (third edition)</a>. Specifically, I suggest you look at chapters 2, 3, 4, 6, 7, 8, 10, 11 (no perfect hash), 12 (no randomly built), 15 (no optimal BST), 18, 22 (no strongly connected components). Also, you could look at the <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Video Lectures, by Erik Demaine and Charles Leiserson</a>, specifically Lectures 1-7, 9-10, and 15-17.
 
 The content of the course will be covered mostly by the book published by *Cambridge University Press* as <a href="https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2">Pearls of Algorithm Engineering</a> (with its [errata corrige](https://docs.google.com/document/d/1FhZ6HbhOxulCDzuAaGdUN8zEkTQbeCO3jJlOFklB6gM)).
 
+If you wish to practice on the exercise part of the exam, here is a <a href="">zipped file</a> containing previous exercises.
 
 ## Lectures 
 
