@@ -41,6 +41,8 @@ The schedule of the next exams follows, but the official dates/hours of the exam
 - 09/12/2024, start at 11:00, rooms C, FINAL TERM: <a href="https://www.dropbox.com/scl/fi/2r87qa04lqd0oqoxym5xq/AE_241209.pdf?rlkey=0ecucpuzrrd2m4qcuqlfa1roz&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/nztg2u44l6fypm8heggdw/AE_241209-solution.pdf?rlkey=9b5q9nx42w3d8s69n91mlyoub&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/o9sck0g3rtqi3qujfjv1h/AlgorithmEngineering-2025-finalTerm.pdf?rlkey=3sg4repmbvqwcemate82zzvh1&dl=0">results</a>.
 - 10/01/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/etm3kyaue7rfk5bysz7kq/AE_250110.pdf?rlkey=gq2basgh3dss75h1lrp27y72n&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/ynwp3mhyu845wov6fgrar/AE_250110-solution.pdf?rlkey=d6h11pbi1ifzei3mag3ch55cn&dl=0">solution</a>.
 - 04/02/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/340ovsu12i5183u2b8dr5/AE_250204.pdf?rlkey=sr1vi0kveex0u8c0bnvuz3b10&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/eg4j4yvu9p2vgzra0h5fs/AE_250204-solution.pdf?rlkey=6l34ud07kfs6owbta59k5y5um&dl=0">solution</a>.
+- 03/06/2025: <a href="https://www.dropbox.com/scl/fi/yrgtc5i9whbcta3eqr2ae/AE_250603.pdf?rlkey=7n4j84p8chnq5od7l3j8x7xfn&dl=0">text</a>.
+- 23/06/2025: <a href="">text</a>.
 
 
 ## Background and Notes of the Course
