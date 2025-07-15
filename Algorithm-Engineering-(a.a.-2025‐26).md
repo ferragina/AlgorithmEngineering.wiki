@@ -26,7 +26,7 @@ Every lecture will follow a problem-driven approach that starts from a real soft
 The course consists of 2 hours of lectures in the first three days of the week, from 9 AM to 11 AM.
 
 - Monday:  9:00 - 11:00, Room Fib C 
-- Tuesday: 9:00 - 11:00, Room Fib C1 
+- Tuesday: 9:00 - 11:00, Room Fib C 
 - Wednesday:  9:00 - 11:00, Room Fib C
 
 ## Exam  
