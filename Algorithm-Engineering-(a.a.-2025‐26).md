@@ -37,12 +37,8 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
-- 11/11/2024, start at 09:00, rooms C and C1, MIDTERM: <a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/uok7nhexcjtcq90h1lu2e/AlgorithmEngineering-2025_res.pdf?rlkey=bup0egnc0k26khcdac45a7xkq&dl=0XXX">results</a>.
-- 09/12/2024, start at 11:00, rooms C, FINAL TERM: <a href="https://www.dropbox.com/scl/fi/2r87qa04lqd0oqoxym5xq/AE_241209.pdf?rlkey=0ecucpuzrrd2m4qcuqlfa1roz&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/nztg2u44l6fypm8heggdw/AE_241209-solution.pdf?rlkey=9b5q9nx42w3d8s69n91mlyoub&dl=0">solution</a>, <a href="https://www.dropbox.com/scl/fi/o9sck0g3rtqi3qujfjv1h/AlgorithmEngineering-2025-finalTerm.pdf?rlkey=3sg4repmbvqwcemate82zzvh1&dl=0">results</a>.
-- 10/01/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/etm3kyaue7rfk5bysz7kq/AE_250110.pdf?rlkey=gq2basgh3dss75h1lrp27y72n&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/ynwp3mhyu845wov6fgrar/AE_250110-solution.pdf?rlkey=d6h11pbi1ifzei3mag3ch55cn&dl=0">solution</a>.
-- 04/02/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/340ovsu12i5183u2b8dr5/AE_250204.pdf?rlkey=sr1vi0kveex0u8c0bnvuz3b10&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/eg4j4yvu9p2vgzra0h5fs/AE_250204-solution.pdf?rlkey=6l34ud07kfs6owbta59k5y5um&dl=0">solution</a>.
-- 03/06/2025: <a href="https://www.dropbox.com/scl/fi/yrgtc5i9whbcta3eqr2ae/AE_250603.pdf?rlkey=7n4j84p8chnq5od7l3j8x7xfn&dl=0">text</a>.
-- 23/06/2025: <a href="https://www.dropbox.com/scl/fi/2mvd2p1vnsxsezeg49avo/AE_250623.pdf?rlkey=wgsvbxpccdbkr1d7yal2l1k32&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/99dkwx7lby1dkyd6w8tdv/AE_250623_solution.pdf?rlkey=bs7iwh270xgzzkpm6eh3y81a1&dl=0">solution</a>.
+- **/11/2025, start at ****, rooms ****, MIDTERM: <a href="">text</a>, <a href="">solution</a>, <a href="">results</a>.
+- **/12/2025, start at ****, rooms ****, FINAL TERM: <a href="">text</a>, <a href="">solution</a>, <a href="">results</a>.
 
 
 ## Background and Notes of the Course
@@ -55,7 +51,7 @@ If you wish to practice on the exercise part of the exam, here is a <a href="">z
 
 ## Lectures 
 
-The lectures below include also some **EXTRA** material, which is suggested to be read for students aiming for high rankings.
+The lectures below also include some **EXTRA** material, which is suggested to be read for students aiming for high rankings.
 
 <table class="table">
   <thead>
@@ -67,13 +63,13 @@ The lectures below include also some **EXTRA** material, which is suggested to b
   </thead>
   <tbody>
     <tr>
-      <th scope="row">16/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array.</td>
       <td>Chap. 1</td>
     </tr>
 
 <tr>
-      <th scope="row">17/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>Some example of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system, a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
       <td>Sect. 5.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
@@ -83,179 +79,179 @@ The lectures below include also some **EXTRA** material, which is suggested to b
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
-      <th scope="row">18/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
       <td>Sect. 5.1.1, 5.1.2, and 5.4 (no Greed Sort).</td>
 </tr>
 <tr>
-      <th scope="row">23/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
       <td>Sect. 5.1.3, 5.2 and 5.2.1.</td>
 </tr>
 <tr>
-      <th scope="row">25/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. </td>
       <td>Sect. 5.3, 5.3.1, 5.3.2, 5.3.3</td>
 </tr>
 <tr>
-      <th scope="row">30/09/24</th>
+      <th scope="row">**/09/25</th>
       <td>Selection of kth ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. </td>
       <td>Sect. 5.3.4</td>
 </tr>
 <tr>
-      <th scope="row">01/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Proof of the expected time complexity of Multi-way Quicksort. Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length.</td>
       <td>Sect. 5.3.4, 3.1 and 3.2</td>
 </tr>
 <tr>
-      <th scope="row">02/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Reservoir sampling: Algorithm and proofs. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 <tr>
-      <th scope="row">07/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
       <td>See notes previous lecture</td>
 </tr>
 <tr>
-      <th scope="row">08/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
       <td>Sect. 7.1 and 7.3</td>
 </tr>
 <tr>
-      <th scope="row">09/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>String sorting: LSD-radix sort, MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
       <td>Sect. 7.2</td>
 </tr>
 <tr>
-      <th scope="row">14/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries, two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td>sect. 9.1, 9.4, 9.5.</td>
 </tr>
 <tr>
-      <th scope="row">15/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Interpolation search and doubling/exponential search, with time and space analysis. Intersection problem: merge-based solution, binarySearch-based solution, and their analysis. Lower bound on the intersection problem. </td>
       <td>sect. 9.3, 6.1 and 6.2.</td>
 </tr>
 <tr>
-      <th scope="row">16/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>More on the intersection problem: mutual partitioning, doubling, two-level scan. </td>
       <td>Sect. 6.3 and 6.4</td>
 </tr>
 <tr>
-      <th scope="row">17/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Exercises. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">21/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in linear time, with example. Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. </td>
       <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
 </tr>
 <tr>
-      <th scope="row">22/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, global rebuilding technique, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
 <tr>
-      <th scope="row">28/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. </td>
       <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
-      <th scope="row">29/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Cuckoo hashing (with all proofs).</td>
       <td>Sect 8.5.</td>
 </tr>
 <tr>
-      <th scope="row">30/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
       <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
 <tr>
-      <th scope="row">31/10/24</th>
+      <th scope="row">**/10/25</th>
       <td>Exercises on midterm topics.</td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">04/11/24</th>
-      <td>Discussion on probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
+      <th scope="row">**/11/25</th>
+      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">05/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Exercises on the topics of the midterm exam</td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">06/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Exercises on the topics of the midterm exam</td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">11/11/24</th>
+      <th scope="row">**/11/25</th>
       <td> MIDTERM EXAM in Rooms C and C1 </td>
       <td><a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">Text</a> and <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a></td>
 </tr>
 <tr>
-      <th scope="row">12/11/24</th>
+      <th scope="row">**/11/25</th>
       <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
       <td>Chap. 11</td>
 </tr>
 <tr>
-      <th scope="row">13/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Another parameterized code: PForDelta. Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">18/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Variable-byte code and (s,c)-dense code, with examples. </td>
       <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
 </tr>
 <tr>
-      <th scope="row">19/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a>: SDSL installation, the int_vector, vlc_vector, enc_vector, and a sketch of bit-vectors and rank/select ops.</td>
       <td><a href="https://www.dropbox.com/scl/fi/78oit8hp9z1vw34asqcvo/sdsl_a_gentle_introduction_finale.pdf?rlkey=39ntx2canyk34lone75bm3cdi&dl=0">slides 1-24</a></td>
 </tr>
 <tr>
-      <th scope="row">20/11/24</th>
+      <th scope="row">**/11/25</th>
       <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. Python code of the algorithms.</td>
       <td><a href="https://www.dropbox.com/scl/fi/mxid56u6r3cfof0wdp717/intCodes.py?rlkey=mfia066wa7pd8y1nf8ner7t73&dl=0">Python code</a></td>
 </tr>
 <tr>
-      <th scope="row">25/11/24 (morning)</th>
+      <th scope="row">**/11/25</th>
       <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinctly encoding of binary trees. </td>
       <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
 </tr>
 <tr>
-      <th scope="row">25/11/24 (afternoon)</th>
+      <th scope="row">**/11/25</th>
       <td>Exercises on integer codes: gamma, delta, Rice, Interpolation, (s,c)-dense codes, Elias-Fano. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">26/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>How to implement Rank-Select with Elias-Fano and get compressed space. Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman (no proof of optimality) and relation to Entropy. Huffman coding: definition, properties and implementation.</td>
       <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
 </tr>
 <tr>
-      <th scope="row">27/11/24</th>
+      <th scope="row">**/11/25</th>
       <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: definition, properties and implementation, with proofs of performance.</td>
       <td>Sect. 12.1.1, 12.2 all (no 12.5) </td>
 </tr>
 <tr>
-      <th scope="row">02/12/24</th>
+      <th scope="row">**/12/25</th>
       <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
       <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
-      <th scope="row">03/12/2024</th>
+      <th scope="row">**/12/25</th>
       <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">09/12/24, at 11:00, room C</th>
+      <th scope="row">0**/12/25, at **:00, room ***</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
