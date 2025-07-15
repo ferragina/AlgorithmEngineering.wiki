@@ -10,17 +10,17 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **Language:** English.    
 
-**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3AXvIFdeKkSQvk3TupfRJlZNgMlOcmWxKxjWzg4hPWjks1%40thread.tacv2/conversations?groupId=a350f200-733a-4760-a152-e5f3c31cabef&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course)
+**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course)
 
-**News:** about this course will be distributed via a <a href="https://t.me/+uBZNz93deVA2NmI0">Telegram channel</a>.
+**News:** about this course will be distributed via a <a href="">Telegram channel</a>.
 
-**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="https://unimap.unipi.it/registri/dettregistriNEW.php?re=11065493::::&ri=9142">official registro</a>.
+**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
 
 ## Goals
 
 In this course, we will study, design, and analyze advanced algorithms and data structures for the efficient solution of combinatorial problems involving all basic data types, such as integers, strings, (geometric) points, trees, and graphs. The design and analysis will involve several models of computation— such as RAM, 2-level memory, cache-oblivious, and streaming— in order to take into account the architectural features and the memory hierarchy of modern PCs and the availability of Big Data upon which those algorithms could work. We will add to such theoretical analysis several other engineering considerations spurring from the implementation of the proposed algorithms and from experiments published in the literature.
 
-Every lecture will follow a problem-driven approach that starts from a real software-design problem, abstracts it in a combinatorial way (suitable for an algorithmic investigation), and then introduces algorithms aimed at minimizing the use of some computational resources like time, space, communication, I/O, energy, etc. Some of these solutions will be discussed also at an experimental level, in order to introduce proper engineering and tuning tools for algorithmic development.
+Every lecture will follow a problem-driven approach that starts from a real software-design problem, abstracts it in a combinatorial way (suitable for an algorithmic investigation), and then introduces algorithms aimed at minimizing the use of some computational resources like time, space, communication, I/O, energy, etc. Some of these solutions will also be discussed at an experimental level, in order to introduce proper engineering and tuning tools for algorithmic development.
 
 ## Week Schedule of the Lectures
 The course consists of 2 hours of lectures in the first three days of the week, from 9 AM to 11 AM.
