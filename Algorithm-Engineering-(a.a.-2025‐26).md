@@ -12,7 +12,7 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course)
 
-**News:** about this course will be distributed via a <a href="">Telegram channel</a>.
+**News:** about this course will be distributed via a <a href="https://t.me/+0V9X3KAqx6MxZmI0">Telegram channel</a>.
 
 **Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
 
