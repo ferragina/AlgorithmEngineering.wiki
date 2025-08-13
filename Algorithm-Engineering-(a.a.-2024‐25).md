@@ -43,6 +43,7 @@ The schedule of the next exams follows, but the official dates/hours of the exam
 - 04/02/2025, start at 11:00, rooms C: <a href="https://www.dropbox.com/scl/fi/340ovsu12i5183u2b8dr5/AE_250204.pdf?rlkey=sr1vi0kveex0u8c0bnvuz3b10&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/eg4j4yvu9p2vgzra0h5fs/AE_250204-solution.pdf?rlkey=6l34ud07kfs6owbta59k5y5um&dl=0">solution</a>.
 - 03/06/2025: <a href="https://www.dropbox.com/scl/fi/yrgtc5i9whbcta3eqr2ae/AE_250603.pdf?rlkey=7n4j84p8chnq5od7l3j8x7xfn&dl=0">text</a>.
 - 23/06/2025: <a href="https://www.dropbox.com/scl/fi/2mvd2p1vnsxsezeg49avo/AE_250623.pdf?rlkey=wgsvbxpccdbkr1d7yal2l1k32&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/99dkwx7lby1dkyd6w8tdv/AE_250623_solution.pdf?rlkey=bs7iwh270xgzzkpm6eh3y81a1&dl=0">solution</a>.
+- 25/07/2025: <a href="https://www.dropbox.com/scl/fi/i90omea01qw7pxoy3j7mr/AE_250715.pdf?rlkey=u0s4mcfzznqso4vmzxhnonp0u&dl=0">text</a>.
 
 
 ## Background and Notes of the Course
