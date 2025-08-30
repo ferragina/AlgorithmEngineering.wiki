@@ -14,7 +14,7 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **News:** about this course will be distributed via a <a href="https://t.me/+0V9X3KAqx6MxZmI0">Telegram channel</a>.
 
-**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
+**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="https://unimap.unipi.it/registri/dettregistriNEW.php?re=11078475::::&ri=9142">official registro</a>.
 
 ## Goals
 
