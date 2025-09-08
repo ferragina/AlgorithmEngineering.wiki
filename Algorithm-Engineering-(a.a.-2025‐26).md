@@ -10,7 +10,7 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **Language:** English.    
 
-**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course)
+**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3Acugd-09QhcpWC8IYn49bgiEOgDvN8fHckev5hfM3nl41%40thread.tacv2/conversations?groupId=53bad018-95d5-408a-a122-1753a9bebce6&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course)
 
 **News:** about this course will be distributed via a <a href="https://t.me/+0V9X3KAqx6MxZmI0">Telegram channel</a>.
 
