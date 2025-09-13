@@ -47,7 +47,7 @@ I strongly suggest refreshing your knowledge about basic Algorithms and Data Str
 
 The content of the course will be covered mostly by the book published by *Cambridge University Press* as <a href="https://www.cambridge.org/core/books/pearls-of-algorithm-engineering/95061352D7263CCCBD4F243018236EB2">Pearls of Algorithm Engineering</a> (with its [errata corrige](https://docs.google.com/document/d/1FhZ6HbhOxulCDzuAaGdUN8zEkTQbeCO3jJlOFklB6gM)).
 
-If you wish to practice on the exercise part of the exam, here is a <a href="">zipped file</a> containing previous exercises.
+If you wish to practice on the exercise part of the exam, here is a <a href="https://www.dropbox.com/scl/fi/taudqp5f850zkbzy5eob3/esami-ALE.zip?rlkey=0n15lvibio1cduhfvbprybhl1&dl=0">zipped file</a> containing previous exercises.
 
 ## Lectures 
 
