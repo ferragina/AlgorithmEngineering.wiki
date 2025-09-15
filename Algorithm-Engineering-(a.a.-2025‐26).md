@@ -63,14 +63,14 @@ The lectures below also include some **EXTRA** material, which is suggested to b
   </thead>
   <tbody>
     <tr>
-      <th scope="row">**/09/25</th>
-      <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array.</td>
-      <td>Chap. 1</td>
+      <th scope="row">15/09/25</th>
+      <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. </td>
+      <td>Chap. 1, and [Introductory slides](https://www.dropbox.com/scl/fi/t90hcxin9sle3jx3alq78/Why-Algorithm-Engineering.ppsx?rlkey=7syxv72lcxkqpt9u28mr2s0p0&dl=0).</td>
     </tr>
 
 <tr>
       <th scope="row">**/09/25</th>
-      <td>Some example of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system, a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
+      <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
       <td>Sect. 5.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
 <tr>
