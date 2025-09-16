@@ -69,8 +69,8 @@ The lectures below also include some **EXTRA** material, which is suggested to b
     </tr>
 
 <tr>
-      <th scope="row">**/09/25</th>
-      <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
+      <th scope="row">16/09/25</th>
+      <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
       <td>Sect. 5.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
 <tr>
@@ -80,7 +80,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/09/25</th>
-      <td>Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
+      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
       <td>Sect. 5.1.1, 5.1.2, and 5.4 (no Greed Sort).</td>
 </tr>
 <tr>
