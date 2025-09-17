@@ -71,24 +71,24 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">16/09/25</th>
       <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
-      <td>Sect. 5.1. Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
+      <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
 <tr>
-      <th scope="row"> </th>
+      <th scope="row">17/09/25</th>
+      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
+      <td>Sect. 5.1.</td>
+</tr>
+<tr>
+      <th scope="row"></th>
       <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees.</i> </td>
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
       <th scope="row">**/09/25</th>
-      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. </td>
-      <td>Sect. 5.1.1, 5.1.2, and 5.4 (no Greed Sort).</td>
-</tr>
-<tr>
-      <th scope="row">**/09/25</th>
-      <td>The multi-way mergesort, with I/O analysis. Lower bound for sorting: comparisons and I/Os.
+      <td>Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
-      <td>Sect. 5.1.3, 5.2 and 5.2.1.</td>
+      <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (no Greed Sort).</td>
 </tr>
 <tr>
       <th scope="row">**/09/25</th>
