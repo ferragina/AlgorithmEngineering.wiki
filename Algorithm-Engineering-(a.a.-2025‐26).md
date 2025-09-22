@@ -84,6 +84,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
+      <th scope="row">22/09/25</th>
+      <td>Not given because the lecture rooms were not accessible.
+      </td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row">**/09/25</th>
       <td>Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
