@@ -97,13 +97,13 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (but no Greed Sort).</td>
 </tr>
 <tr>
-      <th scope="row">**/09/25</th>
-      <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. </td>
-      <td>Sect. 5.3, 5.3.1, 5.3.2, 5.3.3</td>
+      <th scope="row">24/09/25</th>
+      <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way, and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. </td>
+      <td>Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.2 (pivot selection), 5.3.3 (bounded QS)</td>
 </tr>
 <tr>
       <th scope="row">**/09/25</th>
-      <td>Selection of kth ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. </td>
+      <td>Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. </td>
       <td>Sect. 5.3.4</td>
 </tr>
 <tr>
