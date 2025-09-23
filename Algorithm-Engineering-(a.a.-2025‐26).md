@@ -90,11 +90,11 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/09/25</th>
+      <th scope="row">23/09/25</th>
       <td>Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
-      <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (no Greed Sort).</td>
+      <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (but no Greed Sort).</td>
 </tr>
 <tr>
       <th scope="row">**/09/25</th>
