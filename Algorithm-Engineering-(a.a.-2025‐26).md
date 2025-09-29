@@ -102,7 +102,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.2 (pivot selection), 5.3.3 (bounded QS)</td>
 </tr>
 <tr>
-      <th scope="row">**/09/25</th>
+      <th scope="row">29/09/25</th>
       <td> Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
       <td>Sect. 5.3.4</td>
 </tr>
