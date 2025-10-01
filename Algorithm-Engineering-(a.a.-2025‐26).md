@@ -112,6 +112,11 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Chap. 3</td>
 </tr>
 <tr>
+      <th scope="row">01/10/25</th>
+      <td>On the intersection problem: merge-based solution, binarySearch-based solution, mutual partitioning, doubling, two-level scan. Their analysis. Lower bound. Interpolation search, with its time and space analysis. </td>
+      <td>Chap. 6 and sect. 9.3.</td>
+</tr>
+<tr>
       <th scope="row">**/10/25</th>
       <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
@@ -135,16 +140,6 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <th scope="row">**/10/25</th>
       <td>Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries, two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td>sect. 9.1, 9.4, 9.5.</td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Interpolation search and doubling/exponential search, with time and space analysis. Intersection problem: merge-based solution, binarySearch-based solution, and their analysis. Lower bound on the intersection problem. </td>
-      <td>sect. 9.3, 6.1 and 6.2.</td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>More on the intersection problem: mutual partitioning, doubling, two-level scan. </td>
-      <td>Sect. 6.3 and 6.4</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
