@@ -117,6 +117,21 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Chap. 6 and sect. 9.3.</td>
 </tr>
 <tr>
+      <th scope="row">06/10/25</th>
+      <td>Lab: The new wave of privacy-preserving data structures.</td>
+      <td><a href="https://www.dropbox.com/scl/fi/yy3dh6nhdw7z6mqk93nsz/Ring-ORAM.pdf?rlkey=66rzjfxwytxpxwnyrcw8im28b&dl=0">Slides</a> and talk by Mariagiovanna Rotundo.</td>
+</tr>
+<tr>
+      <th scope="row">07/10/25</th>
+      <td>Lab: The SDSL library.</td>
+      <td><a href="">Slides</a> and talk by Lorenzo Bellomo.</td>
+</tr>
+<tr>
+      <th scope="row">08/10/25</th>
+      <td>Lab: The SDSL library (contd).</td>
+      <td><a href="">Slides</a> and talk by Lorenzo Bellomo.</td>
+</tr>
+<tr>
       <th scope="row">**/10/25</th>
       <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
