@@ -124,12 +124,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">07/10/25</th>
       <td>Lab: The SDSL library.</td>
-      <td><a href="">Slides</a> and talk by Lorenzo Bellomo.</td>
+      <td><a href="https://www.dropbox.com/scl/fi/a97nylasb90x3xtq9f0dc/sdsl_a_gentle_introduction_finale.pdf?rlkey=mwrwrhz7ff25mdj0en4526olf&dl=0">Slides</a> and talk by Lorenzo Bellomo.</td>
 </tr>
 <tr>
       <th scope="row">08/10/25</th>
       <td>Lab: The SDSL library (contd).</td>
-      <td><a href="">Slides</a> and talk by Lorenzo Bellomo.</td>
+      <td>Slides of the previous lecture and talk by Lorenzo Bellomo.</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
