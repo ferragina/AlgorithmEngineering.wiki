@@ -132,13 +132,13 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Slides of the previous lecture and talk by Lorenzo Bellomo.</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
-      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
+      <th scope="row">13/10/25</th>
+      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
-      <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
+      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
       <td>See notes previous lecture</td>
 </tr>
 <tr>
