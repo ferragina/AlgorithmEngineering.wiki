@@ -138,7 +138,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">14/10/25</th>
-      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
+      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
       <td>See notes previous lecture</td>
 </tr>
 <tr>
