@@ -137,7 +137,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
+      <th scope="row">14/10/25</th>
       <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. </td>
       <td>See notes previous lecture</td>
 </tr>
