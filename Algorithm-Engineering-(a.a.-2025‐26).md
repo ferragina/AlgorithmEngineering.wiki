@@ -142,14 +142,14 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>See notes previous lecture</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
-      <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. </td>
-      <td>Sect. 7.1 and 7.3</td>
+      <th scope="row">15/10/25</th>
+      <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
+      <td>Chap. 7</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
-      <td>String sorting: LSD-radix sort, MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
-      <td>Sect. 7.2</td>
+      <td>String sorting: MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
+      <td>CXhap. 7</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
