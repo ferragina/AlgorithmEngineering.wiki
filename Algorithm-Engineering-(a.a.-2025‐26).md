@@ -147,8 +147,8 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Chap. 7</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
-      <td>String sorting: MSD-radix sort, uncompacted tries and their implementation with arrays and hash tables. Asymptotic analysis in time and space, and proof of correctness. </td>
+      <th scope="row">20/10/25</th>
+      <td>String sorting: MSD-radix sort, uncompacted tries, and their implementation with arrays and hash tables. <br><br><b>EXTRA</b> is the asymptotic analysis in time and space (Sect. 7.2.1). </td>
       <td>CXhap. 7</td>
 </tr>
 <tr>
