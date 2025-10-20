@@ -148,13 +148,13 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">20/10/25</th>
-      <td>String sorting: MSD-radix sort, uncompacted tries, and their implementation with arrays and hash tables. <br><br><b>EXTRA</b> is the asymptotic analysis in time and space (Sect. 7.2.1). </td>
-      <td>CXhap. 7</td>
+      <td>String sorting: MSD-radix sort, uncompacted tries, and their implementation with arrays and hash tables. Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries. Analysis of space, I/Os, and time of all described solutions.<br><br><b>EXTRA</b> is the asymptotic analysis in time and space of MSD-radix sort (Sect. 7.2.1). </td>
+      <td>Sect. 9.1 (array + FC), 9.4 (CT), 9.5 (PT).</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
-      <td>Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries, two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
-      <td>sect. 9.1, 9.4, 9.5.</td>
+      <td> Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
