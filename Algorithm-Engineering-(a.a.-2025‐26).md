@@ -153,7 +153,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
-      <td> Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
+      <td> Array-based string search. Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td></td>
 </tr>
 <tr>
