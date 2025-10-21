@@ -152,7 +152,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Sect. 9.1 (array + FC), 9.4 (CT), 9.5 (PT).</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
+      <th scope="row">21/10/25</th>
       <td> Array-based string search. Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td></td>
 </tr>
