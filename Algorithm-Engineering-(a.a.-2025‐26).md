@@ -157,7 +157,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
+      <th scope="row">22/10/25</th>
       <td>Exercises. </td>
       <td></td>
 </tr>
