@@ -157,6 +157,10 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
+      <th scope="row">10/11/25</th>
+      <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
+      <td><a href="">Text</a> and <a href="">solution</a></td>
+</tr><tr>
       <th scope="row">22/10/25</th>
       <td>Exercises. </td>
       <td></td>
@@ -205,11 +209,6 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <th scope="row">**/11/25</th>
       <td>Exercises on the topics of the midterm exam</td>
       <td> </td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td> MIDTERM EXAM in Rooms C and C1 </td>
-      <td><a href="https://www.dropbox.com/scl/fi/54aq0fyldziyrb1hf1z2q/AE_241111.pdf?rlkey=zxj9j85kt1d60m65qsrptou3q&dl=0">Text</a> and <a href="https://www.dropbox.com/scl/fi/60n9i2xekijbseoso6nkd/AE_241111-solution.pdf?rlkey=v5bqdqn64r05vmxymvh4jm0fs&dl=0">solution</a></td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
