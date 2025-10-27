@@ -170,8 +170,9 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <th scope="row">10/11/25</th>
       <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
       <td><a href="">Text</a> and <a href="">solution</a></td>
-</tr><tr>
-      <th scope="row">22/10/25</th>
+</tr>
+<tr>
+      <th scope="row">**/10/25</th>
       <td>Exercises. </td>
       <td></td>
 </tr>
