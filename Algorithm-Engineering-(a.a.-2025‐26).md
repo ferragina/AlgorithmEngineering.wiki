@@ -163,9 +163,15 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">28/10/25</th>
-      <td>Array LCP and its construction in linear time, with example. Suffix trees: properties, construction from Suffix Arrays and LCP array. Search and mining algorithms over suffix arrays and suffix trees. </td>
+      <td>Array LCP and its construction in linear time, with an example. Suffix trees: properties, construction from Suffix Arrays and LCP array, search operations. </td>
       <td> </td>
 </tr>
+<tr>
+      <th scope="row">29/10/25</th>
+      <td>Text mining over suffix arrays and suffix trees, and other exercises. </td>
+      <td> </td>
+</tr>
+
 <tr>
       <th scope="row">10/11/25</th>
       <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
