@@ -171,16 +171,30 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Text mining over suffix arrays and suffix trees, and other exercises. </td>
       <td> </td>
 </tr>
-
+<tr>
+      <th scope="row">**/11/25</th>
+      <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
+      <td>Chap. 11</td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td>Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
+      <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. </td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td>Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
+      <td></td>
+</tr>
 <tr>
       <th scope="row">10/11/25</th>
       <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
       <td><a href="">Text</a> and <a href="">solution</a></td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Exercises. </td>
-      <td></td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
@@ -203,49 +217,9 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
-      <td>Exercises on midterm topics.</td>
-      <td> </td>
-</tr>
-<tr>
       <th scope="row">**/11/25</th>
       <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
       <td> </td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Exercises on the topics of the midterm exam</td>
-      <td> </td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Exercises on the topics of the midterm exam</td>
-      <td> </td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
-      <td>Chap. 11</td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Another parameterized code: PForDelta. Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Variable-byte code and (s,c)-dense code, with examples. </td>
-      <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Lab activity with student's laptops on the <a href="https://github.com/simongog/sdsl-lite">SDSL library</a>: SDSL installation, the int_vector, vlc_vector, enc_vector, and a sketch of bit-vectors and rank/select ops.</td>
-      <td><a href="https://www.dropbox.com/scl/fi/78oit8hp9z1vw34asqcvo/sdsl_a_gentle_introduction_finale.pdf?rlkey=39ntx2canyk34lone75bm3cdi&dl=0">slides 1-24</a></td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. Python code of the algorithms.</td>
-      <td><a href="https://www.dropbox.com/scl/fi/mxid56u6r3cfof0wdp717/intCodes.py?rlkey=mfia066wa7pd8y1nf8ner7t73&dl=0">Python code</a></td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
