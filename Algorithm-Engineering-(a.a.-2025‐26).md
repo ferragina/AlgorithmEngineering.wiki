@@ -134,7 +134,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">13/10/25</th>
       <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
-      <td><a href="http://didawiki.di.unipi.it/lib/exe/fetch.php/magistraleinformaticanetworking/ae/ae2011/04_ericksonnotes-treap-sl.pdf">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
+      <td><a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
 </tr>
 <tr>
       <th scope="row">14/10/25</th>
