@@ -178,12 +178,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">04/11/25</th>
-      <td>Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. </td>
+      <td>Universal hashing (definition and properties). One example of Universal nash functions, with correctness proof. </td>
       <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
-      <td>Cuckoo hashing (with all proofs).</td>
+      <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing (with all proofs).</td>
       <td>Sect 8.5.</td>
 </tr>
 <tr>
