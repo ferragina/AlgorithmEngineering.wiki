@@ -172,6 +172,26 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td> </td>
 </tr>
 <tr>
+      <th scope="row">03/11/25</th>
+      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
+      <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
+</tr>
+<tr>
+      <th scope="row">04/11/25</th>
+      <td>Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. </td>
+      <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
+</tr>
+<tr>
+      <th scope="row">**/10/25</th>
+      <td>Cuckoo hashing (with all proofs).</td>
+      <td>Sect 8.5.</td>
+</tr>
+<tr>
+      <th scope="row">10/11/25</th>
+      <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
+      <td><a href="">Text</a> and <a href="">solution</a></td>
+</tr>
+<tr>
       <th scope="row">**/11/25</th>
       <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
       <td>Chap. 11</td>
@@ -190,26 +210,6 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <th scope="row">**/11/25</th>
       <td>Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">10/11/25</th>
-      <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
-      <td><a href="">Text</a> and <a href="">solution</a></td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, global rebuilding technique, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
-      <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Universal hashing (definition and properties). Three examples of Universal Hash functions, one with correctness proof. The "power of two choices" result. </td>
-      <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Cuckoo hashing (with all proofs).</td>
-      <td>Sect 8.5.</td>
 </tr>
 <tr>
       <th scope="row">**/10/25</th>
