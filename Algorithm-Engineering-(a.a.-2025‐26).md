@@ -182,14 +182,29 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
-      <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing (with all proofs).</td>
+      <th scope="row">05/10/25</th>
+      <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
       <td>Sect 8.5.</td>
 </tr>
 <tr>
       <th scope="row">10/11/25</th>
       <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
       <td><a href="">Text</a> and <a href="">solution</a></td>
+</tr>
+<tr>
+      <th scope="row">**/10/25</th>
+      <td>Cuckoo hashing (with proofs).</td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">**/10/25</th>
+      <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
+      <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
+      <td> </td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
@@ -210,16 +225,6 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <th scope="row">**/11/25</th>
       <td>Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">**/10/25</th>
-      <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
-      <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines and P2P. Spectral Bloom Filter and its probability of error. Exercises. </td>
-      <td> </td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
