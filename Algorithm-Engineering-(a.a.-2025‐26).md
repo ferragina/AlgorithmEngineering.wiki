@@ -192,7 +192,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td><a href="">Text</a> and <a href="">solution</a></td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
+      <th scope="row">11/10/25</th>
       <td>Cuckoo hashing (with proofs).</td>
       <td></td>
 </tr>
