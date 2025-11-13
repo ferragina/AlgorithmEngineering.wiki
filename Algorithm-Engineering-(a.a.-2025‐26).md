@@ -197,7 +197,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/10/25</th>
+      <th scope="row">12/10/25</th>
       <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
       <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
