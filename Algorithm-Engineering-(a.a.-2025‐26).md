@@ -189,7 +189,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">10/11/25</th>
       <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
-      <td><a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">Text</a>, <a href="">solution</a>, and <a href="https://www.dropbox.com/scl/fi/26q2n82apu1qsfnrqdz2c/AlgorithmEngineering-2026midterm.pdf?rlkey=pxnxz5vlyuyprj22xx1atb0xz&dl=0">results</a>.</td>
+      <td><a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">Text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>, and <a href="https://www.dropbox.com/scl/fi/26q2n82apu1qsfnrqdz2c/AlgorithmEngineering-2026midterm.pdf?rlkey=pxnxz5vlyuyprj22xx1atb0xz&dl=0">results</a>.</td>
 </tr>
 <tr>
       <th scope="row">11/10/25</th>
