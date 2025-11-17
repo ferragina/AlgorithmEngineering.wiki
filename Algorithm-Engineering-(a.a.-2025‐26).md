@@ -208,7 +208,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes.  </td>
+      <td> Prefix-free codes, the notion of entropy. Shannon Theorem and optimal codes.  </td>
       <td>Chap. 11</td>
 </tr>
 <tr>
@@ -228,7 +228,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td>The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
+      <td>Integer coding: the problem and some considerations. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
       <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
 </tr>
 <tr>
