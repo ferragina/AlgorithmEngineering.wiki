@@ -203,7 +203,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">17/11/25</th>
-      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon Theorem and optimal codes.  </td>
+      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon's Theorem and optimal codes.  </td>
       <td> </td>
 </tr>
 <tr>
