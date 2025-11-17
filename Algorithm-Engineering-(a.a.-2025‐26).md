@@ -208,12 +208,27 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. </td>
+      <td> Prefix-free codes, the notion of entropy. Integer coding: the problem and some considerations. Shannon Theorem and optimal codes.  </td>
       <td>Chap. 11</td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td>Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
+      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman (no proof of optimality) and relation to Entropy. Huffman coding: definition, properties and implementation.</td>
+      <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: definition, properties and implementation, with proofs of performance.</td>
+      <td>Sect. 12.1.1, 12.2 all (no 12.5) </td>
+</tr>
+<tr>
+      <th scope="row">**/12/25</th>
+      <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
+      <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
+</tr>
+<tr>
+      <th scope="row">**/11/25</th>
+      <td>The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
       <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
 </tr>
 <tr>
@@ -233,23 +248,8 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td>Exercises on integer codes: gamma, delta, Rice, Interpolation, (s,c)-dense codes, Elias-Fano. </td>
+      <td>How to implement Rank-Select with Elias-Fano and get compressed space.  Exercises on integer codes: gamma, delta, Rice, Interpolation, (s,c)-dense codes, Elias-Fano. </td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>How to implement Rank-Select with Elias-Fano and get compressed space. Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman (no proof of optimality) and relation to Entropy. Huffman coding: definition, properties and implementation.</td>
-      <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: definition, properties and implementation, with proofs of performance.</td>
-      <td>Sect. 12.1.1, 12.2 all (no 12.5) </td>
-</tr>
-<tr>
-      <th scope="row">**/12/25</th>
-      <td>Arithmetic coding: the converter tool and entropy bounds. Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
-      <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
       <th scope="row">**/12/25</th>
