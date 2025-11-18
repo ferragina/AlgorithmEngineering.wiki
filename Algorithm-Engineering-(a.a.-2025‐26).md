@@ -204,17 +204,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">17/11/25</th>
       <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon's Theorem and optimal codes.  </td>
-      <td> </td>
+      <td></td>
 </tr>
 <tr>
-      <th scope="row">**/11/25</th>
-      <td>  </td>
-      <td>Chap. 11</td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Huffman (no proof of optimality) and relation to Entropy. Huffman coding: definition, properties and implementation.</td>
-      <td>Chap. 12: 12.1 (no Lemmas 12.1-12.2, and their proofs).</td>
+      <th scope="row">18/11/25</th>
+      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Entropy. Huffman coding: definition, properties, relation to Entropy, and implementation.<br><b>EXTRA:</b> Proof of Huffman's optimality and cost</td>
+      <td>Chap. 12.</td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
