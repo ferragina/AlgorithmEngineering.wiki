@@ -216,7 +216,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Arithmetic coding: algorithm, properties, the converter tool and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr> 
-<th scope="row">19/11/25</th>
+<th scope="row">24/11/25</th>
 <td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
       <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
 </tr>
