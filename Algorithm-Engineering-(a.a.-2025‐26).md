@@ -208,12 +208,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">18/11/25</th>
-      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Entropy. Huffman coding: definition, properties, relation to Entropy, and implementation. Canonical Huffman: definition, properties and implementation. Arithmetic coding: definition, properties and implementation, with proofs of performance. <br><b>EXTRA:</b> Proof of Huffman's optimality and cost</td>
+      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Entropy. Huffman coding: definition, properties, relation to Entropy, and implementation. Canonical Huffman: definition, properties and implementation. <br><b>EXTRA:</b> Proof of Huffman's optimality and cost</td>
       <td>Chap. 12.</td>
 </tr>
 <tr>
       <th scope="row">19/11/25</th>
-      <td>Arithmetic coding: the converter tool and entropy bounds. <td>Chap. 12.</td>
+      <td>Arithmetic coding: algorithm, properties, the converter tool and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr> 
 <th scope="row">19/11/25</th>
