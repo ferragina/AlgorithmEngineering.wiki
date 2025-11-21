@@ -213,17 +213,17 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">19/11/25</th>
-      <td>Arithmetic coding: algorithm, properties, the converter tool and entropy bounds. Comparison against Huffman's coding. <td> </td>
+      <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr> 
 <th scope="row">24/11/25</th>
-<td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, the issue of the finite window. Exercises</td>
+<td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, and the issue of the finite window.</td>
       <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
       <td>Integer coding: the problem and some considerations. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
-      <td><a href="https://www.dropbox.com/scl/fi/kvsu8xgimzviprwqz8ily/byteCodes.py?rlkey=819i0rxoxu7rotm5t21md4jl4&dl=0">Python code</a> and <a href="https://www.dropbox.com/scl/fi/4or7migdiw2vrtp8d5o1d/VBcodes.pdf?rlkey=whmsv05dd5uforzrbw3zj4m7y&dl=0">slide</a></td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
@@ -243,11 +243,6 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 <tr>
       <th scope="row">**/11/25</th>
       <td>How to implement Rank-Select with Elias-Fano and get compressed space.  Exercises on integer codes: gamma, delta, Rice, Interpolation, (s,c)-dense codes, Elias-Fano. </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">**/12/25</th>
-      <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
