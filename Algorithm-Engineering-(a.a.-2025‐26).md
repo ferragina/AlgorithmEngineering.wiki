@@ -251,7 +251,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td></td>
 </tr>
 <tr>
-      <th scope="row">0**/12/25, at **:00, room ***</th>
+      <th scope="row">15/12/25, at 11:00, room D3 (Polo Fibonacci)</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
