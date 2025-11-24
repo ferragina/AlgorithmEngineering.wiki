@@ -221,23 +221,28 @@ The lectures below also include some **EXTRA** material, which is suggested to b
       <td>Chap. 11 and 13 of the book. No (s,c)-dense code. No LZ78 and LZW. </td>
 </tr>
 <tr>
-      <th scope="row">**/11/25</th>
-      <td> Parameterized codes: Rice, PForDelta. Interpolative code. </td>
+      <th scope="row">25/11/25</th>
+      <td> Parameterized codes: Rice, PForDelta. Interpolative code. Elias-Fano code: definition, properties, and time/space complexity. Access and NextGEQ operations. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/11/25</th>
-      <td>Elias-Fano code: definition, properties, and time/space complexity. Definition of Rank/Select operations and comments. Access and NextGEQ operations. Examples on Elias-Fano.</td>
+      <th scope="row">26/11/25</th>
+      <td> Exercises on integer codes. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/11/25</th>
-      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinctly encoding of binary trees. </td>
+      <th scope="row">01/12/25</th>
+      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinct encoding of binary trees. </td>
       <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
 </tr>
 <tr>
-      <th scope="row">**/11/25</th>
-      <td>How to implement Rank-Select with Elias-Fano and get compressed space.  Exercises on integer codes: gamma, delta, Rice, Interpolation, (s,c)-dense codes, Elias-Fano. </td>
+      <th scope="row">02/12/25</th>
+      <td>How to implement Rank-Select with Elias-Fano and get compressed space.  Exercises on integer codes. </td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">03/12/25</th>
+      <td>Exercises </td>
       <td></td>
 </tr>
 <tr>
