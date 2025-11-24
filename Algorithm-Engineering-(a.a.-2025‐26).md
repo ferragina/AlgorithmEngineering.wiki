@@ -217,17 +217,12 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr> 
 <th scope="row">24/11/25</th>
-<td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, and the issue of the finite window.</td>
-      <td>Chap. 13 of the book. gzip and LZ77 and LZSS (13.1) but no LZ78 and LZW.</td>
+<td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, and the issue of the finite window. Integer coding: the problem and some considerations. The codes Unary, Gamma and Delta, Variable-byte, and their space/time performance, and consideration of optimal distributions. </td>
+      <td>Chap. 11 and 13 of the book. No (s,c)-dense code. No LZ78 and LZW. </td>
 </tr>
 <tr>
       <th scope="row">**/11/25</th>
-      <td>Integer coding: the problem and some considerations. The codes Gamma and Delta, space/time performance, and consideration on optimal distributions. Parameterized codes: Rice. Another parameterized code: PForDelta. Variable-byte code and (s,c)-dense code, with examples. </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">**/11/25</th>
-      <td> Computing the optimal setting of the parameters in (s,c)-dense codes. Interpolative code. </td>
+      <td> Parameterized codes: Rice, PForDelta. Interpolative code. </td>
       <td></td>
 </tr>
 <tr>
