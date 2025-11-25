@@ -222,7 +222,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">25/11/25</th>
-      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity. </td>
+      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Exercises. </td>
       <td></td>
 </tr>
 <tr>
@@ -232,7 +232,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">01/12/25</th>
-      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinct encoding of binary trees. </td>
+      <td>Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity. Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. Succinct encoding of binary trees. </td>
       <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
 </tr>
 <tr>
