@@ -222,7 +222,7 @@ The lectures below also include some **EXTRA** material, which is suggested to b
 </tr>
 <tr>
       <th scope="row">25/11/25</th>
-      <td> Parameterized codes: Rice, PForDelta. Interpolative code. Elias-Fano code: definition, properties, and time/space complexity. Access and NextGEQ operations. </td>
+      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity. </td>
       <td></td>
 </tr>
 <tr>
