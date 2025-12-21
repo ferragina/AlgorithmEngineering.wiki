@@ -37,6 +37,8 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
+- 10/11/2025:  MidTerm <a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>.
+- 15/12/2025:  FinalTerm <a href="https://www.dropbox.com/scl/fi/anynozsmu054bnn1xt4ls/AE_251215.pdf?rlkey=wvsethlym4k7ngfdl2a23m0f8&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/z3ljqy92fx6lloqvctjlu/AE_251215-soluzione.pdf?rlkey=fvl74mk33h2q71fipvod9oyo8&dl=0">solution</a>.
 - 13/01/2026, start at 9:00, room E (Polo Fibonacci): <a href="">text</a>, <a href="">solution</a>, <a href="">results</a>.
 - 09/02/2025, start at 9:00, rooms D2 (Polo Fibonacci): <a href="">text</a>, <a href="">solution</a>, <a href="">results</a>.
 
