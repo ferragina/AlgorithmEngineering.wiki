@@ -39,7 +39,7 @@ The schedule of the next exams follows, but the official dates/hours of the exam
 
 - 10/11/2025:  MidTerm <a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>.
 - 15/12/2025:  FinalTerm <a href="https://www.dropbox.com/scl/fi/anynozsmu054bnn1xt4ls/AE_251215.pdf?rlkey=wvsethlym4k7ngfdl2a23m0f8&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/z3ljqy92fx6lloqvctjlu/AE_251215-soluzione.pdf?rlkey=fvl74mk33h2q71fipvod9oyo8&dl=0">solution</a>.
-- 13/01/2026, start at 9:00: <a href="https://www.dropbox.com/scl/fi/k3wey7s7yeuag9gzxri1j/AE_260113.pdf?rlkey=4w8kmu2tkp37scqhqaoky041a&dl=0">text</a>, <a href="">solution</a>.
+- 13/01/2026, start at 9:00: <a href="https://www.dropbox.com/scl/fi/k3wey7s7yeuag9gzxri1j/AE_260113.pdf?rlkey=4w8kmu2tkp37scqhqaoky041a&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/b5pnmgx9dftd5h94pd94e/AE_260113-soluzione.pdf?rlkey=qnuup0ptzijis8kimj1bmom3s&dl=0">solution</a>.
 - 09/02/2025, start at 9:00, rooms D2 (Polo Fibonacci): <a href="">text</a>, <a href="">solution</a>, <a href="">results</a>.
 
 
