@@ -10,11 +10,11 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **Language:** English.    
 
-**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="https://teams.microsoft.com/l/team/19%3Acugd-09QhcpWC8IYn49bgiEOgDvN8fHckev5hfM3nl41%40thread.tacv2/conversations?groupId=53bad018-95d5-408a-a122-1753a9bebce6&tenantId=c7456b31-a220-47f5-be52-473828670aa1">virtual room</a> of the course)
+**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course)
 
-**News:** about this course will be distributed via a <a href="https://t.me/+0V9X3KAqx6MxZmI0">Telegram channel</a>.
+**News:** about this course will be distributed via a <a href="https://t.me/+w7aqNAW_wkgwZDVk">Telegram channel</a>.
 
-**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="https://unimap.unipi.it/registri/dettregistriNEW.php?re=11078475::::&ri=9142">official registro</a>.
+**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
 
 ## Goals
 
@@ -26,21 +26,20 @@ Every lecture will follow a problem-driven approach that starts from a real soft
 The course consists of 2 hours of lectures in the first three days of the week, from 9 AM to 11 AM.
 
 - Monday:  9:00 - 11:00, Room Fib C 
-- Tuesday: 9:00 - 11:00, Room Fib C 
-- Wednesday:  9:00 - 11:00, Room Fib C
+- Tuesday: 9:00 - 11:00, Room Fib E 
+- Wednesday:  9:00 - 11:00, Room Fib C1
 
 ## Exam  
 
 The exam will consist of a written test including two parts: **exercises and theory questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
 
-The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam, but this may occur just once. The second time this happens, the rank of the first part is dropped, and the student has to do both parts again.
+The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam. 
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
-- 10/11/2025:  MidTerm <a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>.
-- 15/12/2025:  FinalTerm <a href="https://www.dropbox.com/scl/fi/anynozsmu054bnn1xt4ls/AE_251215.pdf?rlkey=wvsethlym4k7ngfdl2a23m0f8&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/z3ljqy92fx6lloqvctjlu/AE_251215-soluzione.pdf?rlkey=fvl74mk33h2q71fipvod9oyo8&dl=0">solution</a>.
-- 13/01/2026, start at 9:00: <a href="https://www.dropbox.com/scl/fi/k3wey7s7yeuag9gzxri1j/AE_260113.pdf?rlkey=4w8kmu2tkp37scqhqaoky041a&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/b5pnmgx9dftd5h94pd94e/AE_260113-soluzione.pdf?rlkey=qnuup0ptzijis8kimj1bmom3s&dl=0">solution</a>.
-- 09/02/2025, start at 9:00: <a href="https://www.dropbox.com/scl/fi/102dybh90a3bv8wthhm4l/AE_260209.pdf?rlkey=l4asjdjh3rgabwphksf0k4t7d&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/c0hm00tvjz6gdyno6cxt3/AE_260209-soluzione.pdf?rlkey=v7kcqngkx8xzxq0iba23txhki&dl=0">solution</a>.
+- **/11/2026:  MidTerm <a href="">text</a>, <a href="">solution</a>.
+- **/12/2026:  FinalTerm <a href="">text</a>, <a href="">solution</a>.
+- **/01/2027, start at 9:00: <a href="">text</a>, <a href="">solution</a>.
 
 
 ## Background and Notes of the Course
@@ -51,7 +50,7 @@ The content of the course will be covered mostly by the book published by *Cambr
 
 If you wish to practice on the exercise part of the exam, here is a <a href="https://www.dropbox.com/scl/fi/taudqp5f850zkbzy5eob3/esami-ALE.zip?rlkey=0n15lvibio1cduhfvbprybhl1&dl=0">zipped file</a> containing previous exercises.
 
-## Lectures 
+## Lectures (**TO BE CHANGED:: Refer to last year**)
 
 The lectures below also include some **EXTRA** material, which is suggested to be read for students aiming for high rankings.
 
