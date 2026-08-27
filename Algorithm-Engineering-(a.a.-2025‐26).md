@@ -39,8 +39,12 @@ The schedule of the next exams follows, but the official dates/hours of the exam
 
 - 10/11/2025:  MidTerm <a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>.
 - 15/12/2025:  FinalTerm <a href="https://www.dropbox.com/scl/fi/anynozsmu054bnn1xt4ls/AE_251215.pdf?rlkey=wvsethlym4k7ngfdl2a23m0f8&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/z3ljqy92fx6lloqvctjlu/AE_251215-soluzione.pdf?rlkey=fvl74mk33h2q71fipvod9oyo8&dl=0">solution</a>.
-- 13/01/2026, start at 9:00: <a href="https://www.dropbox.com/scl/fi/k3wey7s7yeuag9gzxri1j/AE_260113.pdf?rlkey=4w8kmu2tkp37scqhqaoky041a&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/b5pnmgx9dftd5h94pd94e/AE_260113-soluzione.pdf?rlkey=qnuup0ptzijis8kimj1bmom3s&dl=0">solution</a>.
-- 09/02/2025, start at 9:00: <a href="https://www.dropbox.com/scl/fi/102dybh90a3bv8wthhm4l/AE_260209.pdf?rlkey=l4asjdjh3rgabwphksf0k4t7d&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/c0hm00tvjz6gdyno6cxt3/AE_260209-soluzione.pdf?rlkey=v7kcqngkx8xzxq0iba23txhki&dl=0">solution</a>.
+- 13/01/2026: <a href="https://www.dropbox.com/scl/fi/k3wey7s7yeuag9gzxri1j/AE_260113.pdf?rlkey=4w8kmu2tkp37scqhqaoky041a&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/b5pnmgx9dftd5h94pd94e/AE_260113-soluzione.pdf?rlkey=qnuup0ptzijis8kimj1bmom3s&dl=0">solution</a>.
+- 09/02/2026: <a href="https://www.dropbox.com/scl/fi/102dybh90a3bv8wthhm4l/AE_260209.pdf?rlkey=l4asjdjh3rgabwphksf0k4t7d&dl=0">text</a>, <a href="https://www.dropbox.com/scl/fi/c0hm00tvjz6gdyno6cxt3/AE_260209-soluzione.pdf?rlkey=v7kcqngkx8xzxq0iba23txhki&dl=0">solution</a>.
+- 09/03/2026: <a href="https://www.dropbox.com/scl/fi/xysab3hqil2scgmj0701q/AE_260309.pdf?rlkey=vao2st5mxyatjldqz5zi36hta&dl=0">text</a>.
+- 04/06/2026: <a href="https://www.dropbox.com/scl/fi/2brt8287v7lbxxscppk77/AE_260604.pdf?rlkey=iwdvzdufjdyn5bdq0mbrowbk6&dl=0">text</a>.
+- 24/06/2026: <a href="https://www.dropbox.com/scl/fi/v409vh6s5qezjeca2ww43/AE_260624.pdf?rlkey=muvcgfvuu2npmgh7r9sbvnc80&dl=0">text</a>.
+- 15/07/2026: <a href="https://www.dropbox.com/scl/fi/qor68py2fyn71sxb80hcr/AE_260715.pdf?rlkey=z2kuwd2yog3cofxdk7qnn1aev&dl=0">text</a>.
 
 
 ## Background and Notes of the Course
