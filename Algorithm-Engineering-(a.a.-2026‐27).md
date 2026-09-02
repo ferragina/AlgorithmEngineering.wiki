@@ -50,9 +50,9 @@ The content of the course will be covered mostly by the book published by *Cambr
 
 If you wish to practice on the exercise part of the exam, here is a <a href="https://www.dropbox.com/scl/fi/taudqp5f850zkbzy5eob3/esami-ALE.zip?rlkey=0n15lvibio1cduhfvbprybhl1&dl=0">zipped file</a> containing previous exercises.
 
-## Lectures (**TO BE CHANGED:: Refer to last year**)
+## Lectures
 
-The lectures below also include some **EXTRA** material, which is suggested to be read for students aiming for high rankings.
+The lectures below also include some additional material; we recommend it for students aiming for high rankings.
 
 <table class="table">
   <thead>
@@ -64,78 +64,78 @@ The lectures below also include some **EXTRA** material, which is suggested to b
   </thead>
   <tbody>
     <tr>
-      <th scope="row">15/09/25</th>
+      <th scope="row">14/09/26</th>
       <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. </td>
-      <td>Chap. 1, and <a href="https://www.dropbox.com/scl/fi/t90hcxin9sle3jx3alq78/Why-Algorithm-Engineering.ppsx?rlkey=7syxv72lcxkqpt9u28mr2s0p0&dl=0">Introductory slides</a>.</td>
+      <td>Chap. 1.</td>
     </tr>
 
 <tr>
-      <th scope="row">16/09/25</th>
+      <th scope="row">15/09/26</th>
       <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
       <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
 <tr>
-      <th scope="row">17/09/25</th>
+      <th scope="row">16/09/26</th>
       <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
       <td>Sect. 5.1.</td>
 </tr>
 <tr>
       <th scope="row"></th>
-      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design and Master Theorem for solving recurrent relations; and Binary Search Trees.</i> </td>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design, the Master Theorem for solving recurrence relations, and Binary Search Trees.</i> </td>
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
-      <th scope="row">22/09/25</th>
-      <td>Not given because the lecture rooms were not accessible.
-      </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">23/09/25</th>
-      <td>Snow Plow, with complexity proof and an example. The case of D disks, and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
+      <th scope="row">21/09/26</th>
+      <td>Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
       <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (but no Greed Sort).</td>
 </tr>
 <tr>
-      <th scope="row">24/09/25</th>
+      <th scope="row">22/09/26</th>
+      <td>Not given.
+      </td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">23/09/26</th>
       <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way, and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). </td>
       <td>Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.2 (pivot selection), 5.3.3 (bounded QS)</td>
 </tr>
 <tr>
-      <th scope="row">29/09/25</th>
-      <td> Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivot" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
-      <td>Sect. 5.3.4</td>
+      <th scope="row">28/09/26</th>
+      <td> Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
+      <td>Sect. 5.3.4 (multi-way QS)</td>
 </tr>
 <tr>
-      <th scope="row">30/09/25</th>
-      <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown length streams: Algorithm and proofs.</td>
+      <th scope="row">29/09/26</th>
+      <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown-length streams: Algorithm and proofs.</td>
       <td>Chap. 3</td>
 </tr>
 <tr>
-      <th scope="row">01/10/25</th>
+      <th scope="row">30/09/26</th>
       <td>On the intersection problem: merge-based solution, binarySearch-based solution, mutual partitioning, doubling, two-level scan. Their analysis. Lower bound. Interpolation search, with its time and space analysis. </td>
-      <td>Chap. 6 and sect. 9.3.</td>
+      <td>Chap. 6. Sect. 9.3 (interpolation search).</td>
 </tr>
 <tr>
-      <th scope="row">06/10/25</th>
-      <td>Lab: The new wave of privacy-preserving data structures.</td>
-      <td><a href="https://www.dropbox.com/scl/fi/yy3dh6nhdw7z6mqk93nsz/Ring-ORAM.pdf?rlkey=66rzjfxwytxpxwnyrcw8im28b&dl=0">Slides</a> and talk by Mariagiovanna Rotundo.</td>
-</tr>
-<tr>
-      <th scope="row">07/10/25</th>
-      <td>Lab: The SDSL library.</td>
-      <td><a href="https://www.dropbox.com/scl/fi/a97nylasb90x3xtq9f0dc/sdsl_a_gentle_introduction_finale.pdf?rlkey=mwrwrhz7ff25mdj0en4526olf&dl=0">Slides</a> and talk by Lorenzo Bellomo.</td>
-</tr>
-<tr>
-      <th scope="row">08/10/25</th>
-      <td>Lab: The SDSL library (contd).</td>
-      <td>Slides of the previous lecture and talk by Lorenzo Bellomo.</td>
-</tr>
-<tr>
-      <th scope="row">13/10/25</th>
+      <th scope="row">05/10/26</th>
       <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
-      <td><a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Notes</a>, and see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a></td>
+      <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
+</tr>
+<tr>
+      <th scope="row">06/10/26</th>
+      <td>Exercises</td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">07/10/26</th>
+      <td>Not given</td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">12/10/26</th>
+      <td> </td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row">14/10/25</th>
