@@ -133,8 +133,8 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">12/10/26</th>
-      <td> </td>
+      <th scope="row"> </th>
+      <td>**OLD LECTURES TO BE UPDATED**</td>
       <td></td>
 </tr>
 <tr>
@@ -183,7 +183,7 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
-      <th scope="row">05/10/25</th>
+      <th scope="row">05/11/25</th>
       <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
       <td>Sect 8.5.</td>
 </tr>
