@@ -10,15 +10,15 @@ This is the material for the course "Algorithms Engineering" taught (since 2009,
 
 **Language:** English.    
 
-**Question time:** Monday: 15-17, or by appointment (also in video-conferencing through the <a href="">virtual room</a> of the course)
+**Question time:** Monday: 15-17, or by appointment (also via video conferencing through the <a href="">virtual room</a> of the course)
 
 **News:** about this course will be distributed via a <a href="https://t.me/+w7aqNAW_wkgwZDVk">Telegram channel</a>.
 
-**Official lectures schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
+**Official lecture schedule:** The schedule and content of the lectures are available below and with the <a href="">official registro</a>.
 
 ## Goals
 
-In this course, we will study, design, and analyze advanced algorithms and data structures for the efficient solution of combinatorial problems involving all basic data types, such as integers, strings, (geometric) points, trees, and graphs. The design and analysis will involve several models of computation— such as RAM, 2-level memory, cache-oblivious, and streaming— in order to take into account the architectural features and the memory hierarchy of modern PCs and the availability of Big Data upon which those algorithms could work. We will add to such theoretical analysis several other engineering considerations spurring from the implementation of the proposed algorithms and from experiments published in the literature.
+In this course, we will study, design, and analyze advanced algorithms and data structures for the efficient solution of combinatorial problems involving all basic data types, such as integers, strings, (geometric) points, trees, and graphs. The design and analysis will involve several models of computation— such as RAM, 2-level memory, cache-oblivious, and streaming— in order to take into account the architectural features and the memory hierarchy of modern PCs and the availability of Big Data upon which those algorithms could work. We will add to such theoretical analysis several other engineering considerations arising from the implementation of the proposed algorithms and from experiments published in the literature.
 
 Every lecture will follow a problem-driven approach that starts from a real software-design problem, abstracts it in a combinatorial way (suitable for an algorithmic investigation), and then introduces algorithms aimed at minimizing the use of some computational resources like time, space, communication, I/O, energy, etc. Some of these solutions will also be discussed at an experimental level, in order to introduce proper engineering and tuning tools for algorithmic development.
 
@@ -31,9 +31,9 @@ The course consists of 2 hours of lectures in the first three days of the week, 
 
 ## Exam  
 
-The exam will consist of a written test including two parts: **exercises and theory questions**. The exam is passed if in both parts the student gets a sufficient score (expressed in 30), which is then averaged.
+The exam will consist of a written test including two parts: **exercises and theory questions**. The exam is passed if, in both parts, the student gets a sufficient score (out of 30), which is then averaged.
 
-The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even of different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam. 
+The first (exercises) and the second (theory questions) parts of the exam can be split into different exam dates, even in different exam sessions. The exam dates are indicated in the calendar on ESAMI. If the second part is not passed or the student abandons the exam, (s)he can keep the rank of the first exam as long as (s)he wishes. But if the student decides to improve her grade and takes that part of the exam again, (s)he loses the previous grade.
 
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
@@ -64,18 +64,18 @@ The lectures below also include some additional material; we recommend it for st
   </thead>
   <tbody>
     <tr>
-      <th scope="row">14/09/26</th>
-      <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. </td>
+      <th scope="row">15/09/26</th>
+      <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array. </td>
       <td>Chap. 1.</td>
     </tr>
 
 <tr>
-      <th scope="row">15/09/26</th>
-      <td>An example of I/O-analysis on the simple problem of summing items stored in an array. Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
+      <th scope="row">16/09/26</th>
+      <td>Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
       <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a></td>
     </tr>
 <tr>
-      <th scope="row">16/09/26</th>
+      <th scope="row">**/09/26</th>
       <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
       <td>Sect. 5.1.</td>
 </tr>
@@ -85,7 +85,7 @@ The lectures below also include some additional material; we recommend it for st
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
-      <th scope="row">21/09/26</th>
+      <th scope="row">**/09/26</th>
       <td>Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
