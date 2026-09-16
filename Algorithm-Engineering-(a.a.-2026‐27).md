@@ -68,26 +68,35 @@ The lectures below also include some additional material; we recommend it for st
       <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array. </td>
       <td>Chap. 1.</td>
     </tr>
-
+<tr>
+      <th scope="row"></th>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design, the Master Theorem for solving recurrence relations, and Binary Search Trees.</i> </td>
+      <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
+</tr>
 <tr>
       <th scope="row">16/09/26</th>
-      <td>Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. </td>
+      <td>Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
       <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a>. Chap. 5.</td>
     </tr>
+<tr>
+      <th scope="row"> </th>
+      <td><b></b></td>
+      <td></td>
+</tr>
 <tr>
       <th scope="row"> </th>
       <td><b>OLD LECTURES TO BE UPDATED</b></td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/09/26</th>
-      <td>Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
-      <td>Sect. 5.1.</td>
+      <th scope="row"> </th>
+      <td><b></b></td>
+      <td></td>
 </tr>
 <tr>
-      <th scope="row"></th>
-      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design, the Master Theorem for solving recurrence relations, and Binary Search Trees.</i> </td>
-      <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
+      <th scope="row">**/09/26</th>
+      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
+      <td>Sect. 5.1.</td>
 </tr>
 <tr>
       <th scope="row">**/09/26</th>
