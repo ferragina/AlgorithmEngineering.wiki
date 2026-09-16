@@ -69,15 +69,15 @@ The lectures below also include some additional material; we recommend it for st
       <td>Chap. 1.</td>
     </tr>
 <tr>
-      <th scope="row"></th>
-      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design, the Master Theorem for solving recurrence relations, and Binary Search Trees.</i> </td>
-      <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
-</tr>
-<tr>
       <th scope="row">16/09/26</th>
       <td>Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
       <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a>.</td>
     </tr>
+<tr>
+      <th scope="row"></th>
+      <td><i>Students are warmly invited to refresh their know-how about the divide-and-conquer technique for algorithm design, the Master Theorem for solving recurrence relations, and Binary Search Trees.</i> </td>
+      <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
+</tr>
 <tr>
       <th scope="row"> </th>
       <td><b></b></td>
