@@ -76,7 +76,7 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row">16/09/26</th>
       <td>Other examples of I/O-analysis: binary search versus B-tree search. The role of the Virtual Memory system: a probabilistic analysis. </td>
-      <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a>. Chap. 5.</td>
+      <td>Read B-tree <a href="https://en.wikipedia.org/wiki/B-tree"> note1 </a> and <a href="https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/btrees.pdf">note2</a>.</td>
     </tr>
 <tr>
       <th scope="row"> </th>
