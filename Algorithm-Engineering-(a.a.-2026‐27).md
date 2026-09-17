@@ -66,7 +66,7 @@ The lectures below also include some additional material; we recommend it for st
     <tr>
       <th scope="row">15/09/26</th>
       <td>Refreshing some basic concepts on the analysis of algorithms: RAM model, time and space complexity, asymptotic analysis, polynomial versus exponential algorithms. Key issues about I/Os and hierarchical memory in managing massive datasets. The two-level memory model and I/O-costs. An example of I/O-analysis on the simple problem of summing items stored in an array. </td>
-      <td>Chap. 1.</td>
+      <td>Chap. 1 and <a href="https://www.dropbox.com/scl/fi/o2hrq2j4gs6zw3w33m76l/Why-Algorithm-Engineering.pptx?rlkey=xvhcd0e5paxejo7yam5j9uy61&dl=0">slide. </td>
     </tr>
 <tr>
       <th scope="row">16/09/26</th>
