@@ -79,6 +79,16 @@ The lectures below also include some additional material; we recommend it for st
       <td>Lectures 2, 9, and 10 of <a href="http://videolectures.net/mit6046jf05_introduction_algorithms/">Demaine's course</a></td>
 </tr>
 <tr>
+      <th scope="row">21/09/26</th>
+      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis.</td>
+      <td>Sect. 5.1.</td>
+</tr>
+<tr>
+      <th scope="row">22/09/26</th>
+      <td>NO LECTURE</td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
@@ -95,12 +105,7 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">**/09/26</th>
-      <td>Sorting versus Permuting, RAM versus two-level memory model. Permuting algorithm via sorting and scanning, and its I/O-bound.  Comments on the I/O complexity of sorting and permuting. Binary MergeSort: I/O-analysis. The multi-way mergesort, with I/O analysis. Comments on impact of data compression. </td>
-      <td>Sect. 5.1.</td>
-</tr>
-<tr>
-      <th scope="row">**/09/26</th>
-      <td>Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
+      <td>The multi-way mergesort, with I/O analysis. Comments on impact of data compression. Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
       <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (but no Greed Sort).</td>
