@@ -152,11 +152,6 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row"> </th>
-      <td><b>OLD LECTURES TO BE UPDATED</b></td>
-      <td></td>
-</tr>
-<tr>
       <th scope="row">14/10/25</th>
       <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
       <td>See notes previous lecture</td>
