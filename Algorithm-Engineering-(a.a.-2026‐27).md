@@ -89,6 +89,12 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
+      <th scope="row">**/09/26</th>
+      <td>The multi-way mergesort, with I/O analysis. Comments on the impact of data compression. Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. 
+      </td>
+      <td>Sect. 5.1.2 (snow plow), and 5.4 (but no Greed Sort).</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
@@ -105,10 +111,10 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">**/09/26</th>
-      <td>The multi-way mergesort, with I/O analysis. Comments on impact of data compression. Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. Lower bound for sorting: comparisons and I/Os.
+      <td>Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
-      <td>Sect. 5.1.2 (snow plow), 5.2 and 5.2.1 (lower bound), and 5.4 (but no Greed Sort).</td>
+      <td>5.2 and 5.2.1 (lower bound).</td>
 </tr>
 <tr>
       <th scope="row">22/09/26</th>
