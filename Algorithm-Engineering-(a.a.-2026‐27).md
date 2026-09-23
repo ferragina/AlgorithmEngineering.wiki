@@ -89,7 +89,7 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">**/09/26</th>
+      <th scope="row">23/09/26</th>
       <td>The multi-way mergesort, with I/O analysis. Comments on the impact of data compression. Snow Plow, with complexity proof and an example. The case of D disks and the disk striping technique with I/O evaluation. 
       </td>
       <td>Sect. 5.1.2 (snow plow), and 5.4 (but no Greed Sort).</td>
