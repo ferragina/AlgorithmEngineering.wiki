@@ -110,17 +110,21 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
+      <th scope="row"> </th>
+      <td><b></b></td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row"> </th>
+      <td><b></b></td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row">**/09/26</th>
       <td>Lower bound for sorting: comparisons and I/Os.
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
       <td>5.2 and 5.2.1 (lower bound).</td>
-</tr>
-<tr>
-      <th scope="row">22/09/26</th>
-      <td>Not given.
-      </td>
-      <td></td>
 </tr>
 <tr>
       <th scope="row">23/09/26</th>
