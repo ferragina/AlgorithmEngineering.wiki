@@ -99,7 +99,7 @@ The lectures below also include some additional material; we recommend it for st
       <td>Lower bound for sorting: comparisons and I/Os. Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way, and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. 
       <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
       </td>
-      <td>5.2 and 5.2.1 (lower bound). Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.3 (bounded QS)</td>
+      <td>Sect. 5.2 and 5.2.1 (lower bound). Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.3 (bounded QS)</td>
 </tr>
 <tr>
       <th scope="row">29/09/26</th>
