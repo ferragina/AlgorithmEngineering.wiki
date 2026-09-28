@@ -95,6 +95,18 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 5.1.2 (snow plow), and 5.4 (but no Greed Sort).</td>
 </tr>
 <tr>
+      <th scope="row">28/09/26</th>
+      <td>Lower bound for sorting: comparisons and I/Os. Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way, and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. 
+      <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
+      </td>
+      <td>5.2 and 5.2.1 (lower bound). Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.3 (bounded QS)</td>
+</tr>
+<tr>
+      <th scope="row">29/09/26</th>
+      <td>How to choose a good pivot. Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). </td>
+      <td>Sect. 5.3.2 (pivot selection).</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
@@ -118,18 +130,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">**/09/26</th>
-      <td>Lower bound for sorting: comparisons and I/Os.
-      <br><br><b>EXTRA</b> is the lower bound on permuting (sect. 5.2.2).
-      </td>
-      <td>5.2 and 5.2.1 (lower bound).</td>
-</tr>
-<tr>
-      <th scope="row">23/09/26</th>
-      <td>Quicksort: recap on best-case, worst-case, and average-case with analysis. 2-way, 3-way, and double-pivot partition for better in-memory quicksort. Bounded Quicksort with space analysis. Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). </td>
-      <td>Sect. 5.3, 5.3.1 (2- and 3-way QS), 5.3.2 (pivot selection), 5.3.3 (bounded QS)</td>
 </tr>
 <tr>
       <th scope="row">28/09/26</th>
