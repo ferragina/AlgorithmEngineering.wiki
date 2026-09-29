@@ -132,39 +132,39 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">28/09/26</th>
+      <th scope="row">//26</th>
       <td>Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
 </tr>
 <tr>
-      <th scope="row">29/09/26</th>
+      <th scope="row">//26</th>
       <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown-length streams: Algorithm and proofs.</td>
       <td>Chap. 3</td>
 </tr>
 <tr>
-      <th scope="row">30/09/26</th>
+      <th scope="row">/10/26</th>
+      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
+      <td>See notes previous lecture</td>
+</tr>
+<tr>
+      <th scope="row">/10/26</th>
       <td>On the intersection problem: merge-based solution, binarySearch-based solution, mutual partitioning, doubling, two-level scan. Their analysis. Lower bound. Interpolation search, with its time and space analysis. </td>
       <td>Chap. 6. Sect. 9.3 (interpolation search).</td>
 </tr>
 <tr>
-      <th scope="row">05/10/26</th>
+      <th scope="row">/10/26</th>
       <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
 <td></td>
 </tr>
 <tr>
-      <th scope="row">06/10/26</th>
+      <th scope="row">/10/26</th>
       <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">07/10/26</th>
+      <th scope="row">/10/26</th>
       <td>Not given</td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">14/10/25</th>
-      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
-      <td>See notes previous lecture</td>
 </tr>
 <tr>
       <th scope="row">15/10/25</th>
