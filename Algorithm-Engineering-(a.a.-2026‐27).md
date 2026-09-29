@@ -103,12 +103,12 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">29/09/26</th>
-      <td>How to choose a good pivot. Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). </td>
-      <td>Sect. 5.3.2 (pivot selection).</td>
+      <td>How to choose a good pivot. Selection of kth-ranked item in O(n log n) time, O(n log k) time, and in linear average time (with proof). Multi-way Quicksort: definition, design, and I/O-complexity. </td>
+      <td>Sect. 5.3.2 (pivot selection), Sect. 5.3.4 (multi-way QS).</td>
 </tr>
 <tr>
       <th scope="row"> </th>
-      <td><b></b></td>
+      <td></td>
       <td></td>
 </tr>
 <tr>
@@ -133,8 +133,8 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">28/09/26</th>
-      <td> Multi-way Quicksort: definition, design, and I/O-complexity. Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
-      <td>Sect. 5.3.4 (multi-way QS)</td>
+      <td> Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row">29/09/26</th>
