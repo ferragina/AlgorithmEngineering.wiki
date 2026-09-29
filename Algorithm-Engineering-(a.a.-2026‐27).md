@@ -133,8 +133,8 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">28/09/26</th>
-      <td> Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. </td>
-      <td></td>
+      <td>Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
+      <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
 </tr>
 <tr>
       <th scope="row">29/09/26</th>
@@ -148,8 +148,8 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">05/10/26</th>
-      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
-      <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
+      <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
+<td></td>
 </tr>
 <tr>
       <th scope="row">06/10/26</th>
