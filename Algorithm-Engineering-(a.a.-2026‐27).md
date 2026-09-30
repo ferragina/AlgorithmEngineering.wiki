@@ -107,6 +107,21 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 5.3.2 (pivot selection), Sect. 5.3.4 (multi-way QS).</td>
 </tr>
 <tr>
+      <th scope="row">30/09/26</th>
+      <td>Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Random sampling: definition, a simple algorithm with its time complexity cost and cons.</td>
+      <td>Chap. 3 (random sampling)</td>
+</tr>
+<tr>
+      <th scope="row">05/10/26</th>
+      <td>NO LECTURE</td>
+      <td></td>
+</tr>
+<tr>
+      <th scope="row">07/10/26</th>
+      <td>NO LECTURE</td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
