@@ -148,7 +148,7 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">//26</th>
-      <td>Selection of k-1 "good pivots" via Oversampling. Proof of the expected time complexity of Multi-way Quicksort. Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
+      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
 </tr>
 <tr>
@@ -182,57 +182,57 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">15/10/25</th>
+      <th scope="row">//26</th>
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
       <td>Chap. 7</td>
 </tr>
 <tr>
-      <th scope="row">20/10/25</th>
+      <th scope="row">//26</th>
       <td>String sorting: MSD-radix sort, uncompacted tries, and their implementation with arrays and hash tables. Prefix search: definition of the problem, reduction to lexicographic search of two types of pattern. Solution based on arrays, Front-coding, two-level indexing based on compacted tries. Analysis of space, I/Os, and time of all described solutions.<br><br><b>EXTRA</b> is the asymptotic analysis in time and space of MSD-radix sort (Sect. 7.2.1). </td>
       <td>Sect. 9.1 (array + FC), 9.4 (CT), 9.5 (PT).</td>
 </tr>
 <tr>
-      <th scope="row">21/10/25</th>
+      <th scope="row">//26</th>
       <td> Array-based string search. Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">27/10/25</th>
+      <th scope="row">//26</th>
       <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in quadratic time. </td>
       <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
 </tr>
 <tr>
-      <th scope="row">28/10/25</th>
+      <th scope="row">//26</th>
       <td>Array LCP and its construction in linear time, with an example. Suffix trees: properties, construction from Suffix Arrays and LCP array, search operations. </td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">29/10/25</th>
+      <th scope="row">//26</th>
       <td>Text mining over suffix arrays and suffix trees, and other exercises. </td>
       <td> </td>
 </tr>
 <tr>
-      <th scope="row">03/11/25</th>
+      <th scope="row">//26</th>
       <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
 <tr>
-      <th scope="row">04/11/25</th>
+      <th scope="row">//26</th>
       <td>Universal hashing (definition and properties). One example of Universal nash functions, with correctness proof. </td>
       <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
-      <th scope="row">05/11/25</th>
+      <th scope="row">//26</th>
       <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
       <td>Sect 8.5.</td>
 </tr>
 <tr>
-      <th scope="row">10/11/25</th>
-      <td> MIDTERM EXAM in Room D3 (Polo Fibonacci) </td>
-      <td><a href="https://www.dropbox.com/scl/fi/ymqcajj1kbj58ls0xnsi8/AE_251110.pdf?rlkey=sikrw2f9d5t3mmy8sn2kguque&dl=0">Text</a>, <a href="https://www.dropbox.com/scl/fi/kc229x1fg94699hu1ebpv/AE_251110-soluzione.pdf?rlkey=rya4s2p9oe3n5cpk7wrir8ss4&dl=0">solution</a>, and <a href="https://www.dropbox.com/scl/fi/26q2n82apu1qsfnrqdz2c/AlgorithmEngineering-2026midterm.pdf?rlkey=pxnxz5vlyuyprj22xx1atb0xz&dl=0">results</a>.</td>
+      <th scope="row">//26</th>
+      <td> MIDTERM EXAM in Room **** (Polo Fibonacci) </td>
+      <td>.</td>
 </tr>
 <tr>
-      <th scope="row">11/10/25</th>
+      <th scope="row">//26</th>
       <td>Cuckoo hashing (with proofs).</td>
       <td></td>
 </tr>
