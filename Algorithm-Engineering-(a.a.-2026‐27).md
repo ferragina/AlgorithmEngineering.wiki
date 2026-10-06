@@ -117,6 +117,11 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
+      <th scope="row">06/11/26</th>
+      <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown-length streams: Algorithm and proofs.</td>
+      <td>Chap. 3</td>
+</tr>
+<tr>
       <th scope="row">07/10/26</th>
       <td>NO LECTURE</td>
       <td></td>
@@ -150,11 +155,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">//26</th>
       <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
       <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown-length streams: Algorithm and proofs.</td>
-      <td>Chap. 3</td>
 </tr>
 <tr>
       <th scope="row">/10/26</th>
