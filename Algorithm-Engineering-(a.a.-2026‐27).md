@@ -117,7 +117,7 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">06/11/26</th>
+      <th scope="row">06/10/26</th>
       <td>Random sampling: disk model, known length (algorithms and proofs). Random sampling on the streaming model: known length. Reservoir sampling on unknown-length streams: Algorithm and proofs.</td>
       <td>Chap. 3</td>
 </tr>
