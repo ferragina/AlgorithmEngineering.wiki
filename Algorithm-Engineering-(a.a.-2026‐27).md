@@ -127,6 +127,11 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
+      <th scope="row">12/10/26</th>
+      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. What is a TREAP: construction and geometric interpretation. 3-sided range queries and their solution, with its output-sensitive time complexity.</td>
+      <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -150,11 +155,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Randomized data structures: skip list with time/space analysis and comments on I/Os. </td>
-      <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
 </tr>
 <tr>
       <th scope="row">/10/26</th>
