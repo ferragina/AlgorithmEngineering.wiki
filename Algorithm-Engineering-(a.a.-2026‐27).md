@@ -167,21 +167,6 @@ The lectures below also include some additional material; we recommend it for st
       <td>Chap. 6. Sect. 9.3 (interpolation search).</td>
 </tr>
 <tr>
-      <th scope="row">/10/26</th>
-      <td>Randomized data structures: Treaps with their various types of operations: search a key, 3-sided range query.</td>
-<td></td>
-</tr>
-<tr>
-      <th scope="row">/10/26</th>
-      <td>Exercises</td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">/10/26</th>
-      <td>Not given</td>
-      <td></td>
-</tr>
-<tr>
       <th scope="row">//26</th>
       <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
       <td>Chap. 7</td>
