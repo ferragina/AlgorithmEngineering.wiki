@@ -132,6 +132,11 @@ The lectures below also include some additional material; we recommend it for st
       <td>see Demaine's lecture <a href="http://videolectures.net/mit6046jf05_demaine_lec12/">num. 12</a> on skip lists.</a>, Notes on <a href="https://www.dropbox.com/scl/fi/uq078umwm0sntfe0awpe2/04__EricksonNotes-Treap-SL.pdf?rlkey=u00drniv8szrlea7efnzeaq4h&dl=0">Treaps</a>.</td>
 </tr>
 <tr>
+      <th scope="row">13/10/26</th>
+      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
+      <td>See notes previous lecture</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -155,11 +160,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">/10/26</th>
-      <td>More on TREAPS: 3-sided range query, insert, delete, split, merge, and proof of their time complexity. Proof of the average depth of a Random Binary Search Tree (i.e., TREAP with random priorities). </td>
-      <td>See notes previous lecture</td>
 </tr>
 <tr>
       <th scope="row">/10/26</th>
