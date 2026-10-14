@@ -137,6 +137,11 @@ The lectures below also include some additional material; we recommend it for st
       <td>See notes previous lecture</td>
 </tr>
 <tr>
+      <th scope="row">14/10/26</th>
+      <td>On the intersection problem: brute-force solution, merge-based solution, binarySearch-based solution, mutual partitioning, doubling, two-level scan. Their time analysis. Lower bound and optimality. </td>
+      <td>Chap. 6. </td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -163,8 +168,8 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">/10/26</th>
-      <td>On the intersection problem: merge-based solution, binarySearch-based solution, mutual partitioning, doubling, two-level scan. Their analysis. Lower bound. Interpolation search, with its time and space analysis. </td>
-      <td>Chap. 6. Sect. 9.3 (interpolation search).</td>
+      <td>Interpolation search, with its time and space analysis. </td>
+      <td>Sect. 9.3 (interpolation search).</td>
 </tr>
 <tr>
       <th scope="row">//26</th>
