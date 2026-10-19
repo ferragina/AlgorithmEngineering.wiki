@@ -142,6 +142,11 @@ The lectures below also include some additional material; we recommend it for st
       <td>Chap. 6. </td>
 </tr>
 <tr>
+      <th scope="row">19/10/26</th>
+      <td>Interpolation search, with its time and space analysis. String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. </td>
+      <td>Sect. 9.3 (interpolation search). Chap. 7.</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -167,14 +172,9 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">/10/26</th>
-      <td>Interpolation search, with its time and space analysis. </td>
-      <td>Sect. 9.3 (interpolation search).</td>
-</tr>
-<tr>
       <th scope="row">//26</th>
-      <td>String sorting: comments on the difficulty of the problem on disk, the lower bound. Multi-key Quicksort: algorithm and analysis. Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
-      <td>Chap. 7</td>
+      <td>Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
+      <td></td>
 </tr>
 <tr>
       <th scope="row">//26</th>
