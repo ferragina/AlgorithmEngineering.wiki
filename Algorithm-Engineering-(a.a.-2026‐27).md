@@ -147,6 +147,11 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 9.3 (interpolation search). Chap. 7.</td>
 </tr>
 <tr>
+      <th scope="row">20/10/26</th>
+      <td>Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -169,11 +174,6 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row"> </th>
       <td><b></b></td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Ternary search tree. LSD-radix sort: asymptotic analysis in time and space, and proof of correctness.</td>
       <td></td>
 </tr>
 <tr>
