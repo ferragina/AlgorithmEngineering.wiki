@@ -155,7 +155,13 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">21/10/26</th>
       <td>String sorting: MSD-radix sort, uncompacted tries, and their implementation with arrays and hash tables. Prefix search: definition of the problem, reduction to lexicographic search of two types of patterns.<br><br><b>EXTRA</b> is the asymptotic analysis in time and space of MSD-radix sort (Sect. 7.2.1). </td>
       <td>Sect. 9.4 (CT).</td>
-</tr><tr>
+</tr>
+<tr>
+      <th scope="row">09/11/26</th>
+      <td> MIDTERM EXAM at 9:00 in Room D3 (Polo Fibonacci) </td>
+      <td>.</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td></td>
       <td></td>
@@ -219,11 +225,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">//26</th>
       <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
       <td>Sect 8.5.</td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td> MIDTERM EXAM in Room **** (Polo Fibonacci) </td>
-      <td>.</td>
 </tr>
 <tr>
       <th scope="row">//26</th>
