@@ -157,14 +157,9 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 9.4 (CT).</td>
 </tr>
 <tr>
-      <th scope="row">09/11/26</th>
-      <td> MIDTERM EXAM at 9:00 in Room D3 (Polo Fibonacci) </td>
-      <td>.</td>
-</tr>
-<tr>
-      <th scope="row"> </th>
-      <td></td>
-      <td></td>
+      <th scope="row">26/10/26</th>
+      <td>Front-coding, two-level indexing based on compacted tries. Analysis of space, I/Os, and time. Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time.</td>
+      <td>Sect. 9.1 (array + FC), 9.5 (PT).</td>
 </tr>
 <tr>
       <th scope="row"> </th>
@@ -184,16 +179,6 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row"> </th>
       <td><b></b></td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Front-coding, two-level indexing based on compacted tries. Analysis of space, I/Os, and time of all described solutions.</td>
-      <td>Sect. 9.1 (array + FC), 9.5 (PT).</td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td> Array-based string search. Two-level indexing based on Patricia Tries. Analysis of space, I/Os, and time of all described solutions. </td>
       <td></td>
 </tr>
 <tr>
