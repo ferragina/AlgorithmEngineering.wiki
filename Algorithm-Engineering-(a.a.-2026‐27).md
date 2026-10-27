@@ -162,6 +162,10 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect. 9.1 (array + FC), 9.5 (PT).</td>
 </tr>
 <tr>
+      <th scope="row">27/10/26</th>
+      <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in quadratic time. </td>
+      <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
+</tr><tr>
       <th scope="row"> </th>
       <td><b>OLD LECTURES TO BE UPDATED</b></td>
       <td></td>
@@ -180,11 +184,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row"> </th>
       <td><b></b></td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Substring search: definition, properties, reduction to prefix search. The Suffix Array. Binary searching the Suffix Array: p log n. Suffix Array construction via qsort and its asymptotic analysis. Array LCP and its construction in quadratic time. </td>
-      <td> All Chap. 10, but NO pages 156-158 for the use of LCP to get p + log n search (lemma 10.2). NO Skew and scan-based algorithms. NO sect 10.3.3. In sect 10.4 do only 10.4.4 (text mining). </td>
 </tr>
 <tr>
       <th scope="row">//26</th>
