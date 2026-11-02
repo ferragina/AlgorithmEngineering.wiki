@@ -170,7 +170,24 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">28/10/26</th>
       <td>Array LCP and its construction in linear time, with an example.</td>
       <td> </td>
-</tr>><tr>
+</tr>
+<tr>
+      <th scope="row">02/11/26</th>
+      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Entropy. Huffman coding: definition, properties, relation to Entropy, and implementation.  <br><b>EXTRA:</b> Proof of Huffman's optimality and cost</td>
+      <td>Chap. 12.</td>
+</tr>
+<tr>
+      <th scope="row">02/11/26 (afternoon)</th>
+      <td>Exercises on the topics of the Midterm exam. <td> </td>
+</tr>
+<tr>
+      <th scope="row">19/11/25</th>
+      <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
+</tr>
+
+
+
+<tr>
       <th scope="row"> </th>
       <td><b>OLD LECTURES TO BE UPDATED</b></td>
       <td></td>
@@ -219,15 +236,6 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">17/11/25</th>
       <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon's Theorem and optimal codes.  </td>
       <td></td>
-</tr>
-<tr>
-      <th scope="row">18/11/25</th>
-      <td>Data Compression. Static, semistatic, and dynamic models for frequency estimation. Entropy. Huffman coding: definition, properties, relation to Entropy, and implementation. Canonical Huffman: definition, properties and implementation. <br><b>EXTRA:</b> Proof of Huffman's optimality and cost</td>
-      <td>Chap. 12.</td>
-</tr>
-<tr>
-      <th scope="row">19/11/25</th>
-      <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr> 
 <th scope="row">24/11/25</th>
