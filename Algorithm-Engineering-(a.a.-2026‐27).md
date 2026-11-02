@@ -178,15 +178,16 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">02/11/26 (afternoon)</th>
-      <td>Exercises on the topics of the Midterm exam. <td> </td>
+      <td>Exercises on midterm exam topics. <td> </td>
 </tr>
 <tr>
-      <th scope="row">19/11/25</th>
+      <th scope="row">03/11/26</th>
       <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
-
-
-
+<tr>
+      <th scope="row">04/11/26</th>
+      <td>Exercises on Huffman and Arithmetic. <td> </td>
+</tr>
 <tr>
       <th scope="row"> </th>
       <td><b>OLD LECTURES TO BE UPDATED</b></td>
