@@ -182,11 +182,11 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">03/11/26</th>
-      <td>Canonical Huffman: definition, properties and implementation. Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
+      <td>Canonical Huffman: definition, properties and implementation.  <td> </td>
 </tr>
 <tr>
       <th scope="row">04/11/26</th>
-      <td>Exercises on Huffman and Arithmetic. <td> </td>
+      <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr>
       <th scope="row"> </th>
