@@ -186,6 +186,10 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">09/11/26</th>
+      <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
+</tr>
+<tr>
+      <th scope="row">09/11/26</th>
       <td>MidTerm exam <td> </td>
 </tr>
 <tr>
@@ -199,10 +203,6 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row">16/11/26</th>
       <td>Two research seminars on Machine Learning and Data Indexing and Compression.<td> </td>
-</tr>
-<tr>
-      <th scope="row">09/11/26</th>
-      <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr>
       <th scope="row"> </th>
