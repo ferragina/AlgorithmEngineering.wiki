@@ -185,7 +185,7 @@ The lectures below also include some additional material; we recommend it for st
       <td>Canonical Huffman: definition, properties and implementation.  <td> </td>
 </tr>
 <tr>
-      <th scope="row">09/11/26</th>
+      <th scope="row">04/11/26</th>
       <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr>
