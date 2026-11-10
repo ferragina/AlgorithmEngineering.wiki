@@ -185,7 +185,23 @@ The lectures below also include some additional material; we recommend it for st
       <td>Canonical Huffman: definition, properties and implementation.  <td> </td>
 </tr>
 <tr>
-      <th scope="row">04/11/26</th>
+      <th scope="row">09/11/26</th>
+      <td>MidTerm exam <td> </td>
+</tr>
+<tr>
+      <th scope="row">10/11/26</th>
+      <td>Exercises on (canonical) Huffman and Arithmetic coding and decoding.<td> </td>
+</tr>
+<tr>
+      <th scope="row">11/11/26</th>
+      <td>More exercises on statistical coding.<td> </td>
+</tr>
+<tr>
+      <th scope="row">16/11/26</th>
+      <td>Two research seminars on Machine Learning and Data Indexing and Compression.<td> </td>
+</tr>
+<tr>
+      <th scope="row">09/11/26</th>
       <td>Arithmetic coding: algorithm, properties, the converter tool, correctness, and entropy bounds. Comparison against Huffman's coding. <td> </td>
 </tr>
 <tr>
