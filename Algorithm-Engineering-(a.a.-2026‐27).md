@@ -208,28 +208,33 @@ The lectures below also include some additional material; we recommend it for st
       <th scope="row">17/11/26</th>
       <td>Lempel-Ziv family of compressors: LZ77 (also with bounded window), LZ78 and LZW, with examples.<td> Chap. 13 (no 13.4)</td>
 </tr>
+<tr> 
+<th scope="row">/11/26</th>
+<td>Integer coding: the problem and some considerations. The codes Unary, Gamma and Delta, Variable-byte, and their space/time performance, and consideration of optimal distributions. </td>
+      <td>Chap. 11 and 13 of the book. No (s,c)-dense code. No LZ78 and LZW. </td>
+</tr>
 <tr>
-      <th scope="row"> </th>
-      <td><b>OLD LECTURES TO BE UPDATED</b></td>
+      <th scope="row">/11/26</th>
+      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Exercises. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row"> </th>
-      <td><b></b></td>
+      <th scope="row">/11/26</th>
+      <td> Exercises on integer codes. </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row"> </th>
-      <td><b></b></td>
+      <th scope="row">/11/26</th>
+      <td>Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity.  </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row"> </th>
-      <td><b></b></td>
-      <td></td>
+      <th scope="row">/11/26</th>
+      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. How to implement Rank-Select with Elias-Fano and get compressed space. </td>
+      <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
 </tr>
 <tr>
-      <th scope="row">//26</th>
+      <th scope="row">/11/26</th>
       <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
@@ -249,47 +254,22 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">12/10/25</th>
+      <th scope="row">/11/26</th>
       <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
       <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
 <tr>
-      <th scope="row">17/11/25</th>
+      <th scope="row">/11/26</th>
       <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon's Theorem and optimal codes.  </td>
       <td></td>
 </tr>
-<tr> 
-<th scope="row">24/11/25</th>
-<td>Dictionary-based compressors: properties and algorithmic structure. LZ77 and LZSS: algorithm, implementation, and the issue of the finite window. Integer coding: the problem and some considerations. The codes Unary, Gamma and Delta, Variable-byte, and their space/time performance, and consideration of optimal distributions. </td>
-      <td>Chap. 11 and 13 of the book. No (s,c)-dense code. No LZ78 and LZW. </td>
-</tr>
 <tr>
-      <th scope="row">25/11/25</th>
-      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Exercises. </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">26/11/25</th>
-      <td> Exercises on integer codes. </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">01/12/25</th>
-      <td>Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity.  </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">02/12/25</th>
-      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. How to implement Rank-Select with Elias-Fano and get compressed space. </td>
-      <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
-</tr>
-<tr>
-      <th scope="row">03/12/25</th>
+      <th scope="row">/11/26</th>
       <td>Exercises </td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">15/12/25, at 11:00, room D3 (Polo Fibonacci)</th>
+      <th scope="row">00/12/26, at 00:00, room **** (Polo Fibonacci)</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
