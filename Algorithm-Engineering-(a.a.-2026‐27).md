@@ -205,6 +205,10 @@ The lectures below also include some additional material; we recommend it for st
       <td>Research seminar on Machine Learning for Data Indexing and Compression.<td> </td>
 </tr>
 <tr>
+      <th scope="row">17/11/26</th>
+      <td>Lempel-Ziv family of compressors: LZ77 (also with bounded window), LZ78 and LZW, with examples.<td> Chap. 13 (no 13.4)</td>
+</tr>
+<tr>
       <th scope="row"> </th>
       <td><b>OLD LECTURES TO BE UPDATED</b></td>
       <td></td>
