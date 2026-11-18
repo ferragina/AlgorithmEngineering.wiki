@@ -209,13 +209,13 @@ The lectures below also include some additional material; we recommend it for st
       <td>Lempel-Ziv family of compressors: LZ77 (also with bounded window), LZ78 and LZW, with examples.<td> Chap. 13 (no 13.4)</td>
 </tr>
 <tr> 
-<th scope="row">/11/26</th>
-<td>Integer coding: the problem and some considerations. The codes Unary, Gamma and Delta, Variable-byte, and their space/time performance, and consideration of optimal distributions. </td>
-      <td>Chap. 11 and 13 of the book. No (s,c)-dense code. No LZ78 and LZW. </td>
+<th scope="row">18/11/26</th>
+<td>Integer coding: the problem and some considerations. The codes Unary, Gamma, Delta, Variable-byte. Parameterised codes: Rice, PForDelta. Considerations on their space/time performance, and optimality. </td>
+      <td>Chap. 11 of the book. No (s,c)-dense code. </td>
 </tr>
 <tr>
       <th scope="row">/11/26</th>
-      <td> Parameterised codes: Rice, PForDelta. Interpolative code. Exercises. </td>
+      <td> Interpolative code. Exercises. </td>
       <td></td>
 </tr>
 <tr>
