@@ -198,7 +198,7 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">11/11/26</th>
-      <td>More exercises on statistical coding.<td> </td>
+      <td>More exercises on statistical coding.<td> <a href="https://unipiit-my.sharepoint.com/shared?listurl=https%3A%2F%2Funipiit%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments&id=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic%2FAE26%20Huffman%20and%20arithmetic%20con%20esercizi%20extra%2Epdf&parent=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic&share=cQqh%2Df%5FlaIiRQ4zQozTuHBQ9EgUC1bLS1GQseYNi3pxeo4C0lA&isSPOFile=1&ovuser=d97360e3%2D138d%2D4b5f%2D956f%2Da646c364a01e%2Cpaolo%2Eferragina%40santannapisa%2Eit&TeamsCID=bab2bd4e%2De31c%2D47cf%2D9d95%2D3ec1b1c64597&OR=Teams%2DHL&CT=1795435123175&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI1MC8yNjExMDEwMDcxNiIsIkhhc0ZlZGVyYXRlZFVzZXIiOnRydWV9&linkOpenTime=1795435123177&CID=2aa751a2%2D40b4%2D4001%2D31df%2Dba08ced285f5&cidOR=SPO">exercises</a></td>
 </tr>
 <tr>
       <th scope="row">16/11/26</th>
