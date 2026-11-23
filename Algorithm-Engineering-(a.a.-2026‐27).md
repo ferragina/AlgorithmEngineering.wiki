@@ -214,18 +214,18 @@ The lectures below also include some additional material; we recommend it for st
       <td>Chap. 11 of the book. No (s,c)-dense code. </td>
 </tr>
 <tr>
+      <th scope="row">23/11/26</th>
+      <td> Exercises on integer codes. </td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row">/11/26</th>
       <td> Interpolative code. Exercises. </td>
       <td></td>
 </tr>
 <tr>
       <th scope="row">/11/26</th>
-      <td> Exercises on integer codes. </td>
-      <td></td>
-</tr>
-<tr>
-      <th scope="row">/11/26</th>
-      <td>Elias-Fano code: definition, properties, access and NextGEQ operations with their time/space complexity.  </td>
+      <td>Elias-Fano code: definition, properties, access, and NextGEQ operations with their time/space complexity.  </td>
       <td></td>
 </tr>
 <tr>
