@@ -216,8 +216,7 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row">23/11/26</th>
       <td> Exercises on integer codes and LZ-based compression. </td>
-      <td> Some exercises on LZ-compression taken from <a href="https://www.dropbox.com/scl/fi/0jkvp0wiyvwhbdzmhn6x2/ALE-Esercizi-su-LZ-et-alii.pdf?rlkey=crznb5burjmjs74s7y6tkuq6t&st=3ylxeo5r&dl=0">here</a>. Some exercises on integer's compression taken from <a href="https://unipiit-my.sharepoint.com/:b:/r/personal/m_odorisio_studenti_unipi_it/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic%2FAE26%20integer%20coding%2Epdf&parent=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic&share=cQpAzzCp2lgdSqXK5ot1gc7MEgUDKb5TatyIxX%5FFop4EEm%5F3Gg
-https://www.dropbox.com/scl/fi/0jkvp0wiyvwhbdzmhn6x2/ALE-Esercizi-su-LZ-et-alii.pdf?rlkey=crznb5burjmjs74s7y6tkuq6t&amp;st=3ylxeo5r&amp;dl=0">here</a>
+      <td> Some exercises on LZ-compression taken from <a href="https://www.dropbox.com/scl/fi/0jkvp0wiyvwhbdzmhn6x2/ALE-Esercizi-su-LZ-et-alii.pdf?rlkey=crznb5burjmjs74s7y6tkuq6t&st=3ylxeo5r&dl=0">here</a>. Some exercises on integer's compression taken from <a href="https://unipiit-my.sharepoint.com/shared?listurl=https%3A%2F%2Funipiit%2Dmy%2Esharepoint%2Ecom%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments&id=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic%2FAE26%20integer%20coding%2Epdf&parent=%2Fpersonal%2Fm%5Fodorisio%5Fstudenti%5Funipi%5Fit%2FDocuments%2FPublic&shareLink=1&ga=1&share=cQpAzzCp2lgdSqXK5ot1gc7MEgUDKb5TatyIxX%5FFop4EEm%5F3Gg">here</a>
  </td>
 </tr>
 <tr>
