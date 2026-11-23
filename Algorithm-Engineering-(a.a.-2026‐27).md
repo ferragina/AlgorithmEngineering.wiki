@@ -215,7 +215,7 @@ The lectures below also include some additional material; we recommend it for st
 </tr>
 <tr>
       <th scope="row">23/11/26</th>
-      <td> Exercises on integer codes. </td>
+      <td> Exercises on integer codes and LZ-based compression. </td>
       <td></td>
 </tr>
 <tr>
