@@ -225,18 +225,13 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">/11/26</th>
+      <th scope="row">24/11/26</th>
       <td>Elias-Fano code: definition, properties, access, and NextGEQ operations with their time/space complexity.  </td>
       <td></td>
 </tr>
 <tr>
       <th scope="row">/11/26</th>
-      <td>Rank and Select: definition and succinct solution for Rank in read-only mode and o(m) space and O(1) time. How to implement Rank-Select with Elias-Fano and get compressed space. </td>
-      <td>Chap. 15: 15.1.1 (no Select implementation); 15.1.2 and 15.2.1</td>
-</tr>
-<tr>
-      <th scope="row">/11/26</th>
-      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational unfeasibility of simple uniform hashing.</td>
+      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational infeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
 </tr>
 <tr>
