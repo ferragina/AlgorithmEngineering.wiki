@@ -38,7 +38,7 @@ The first (exercises) and the second (theory questions) parts of the exam can be
 The schedule of the next exams follows, but the official dates/hours of the exams are in the <a href="https://esami.unipi.it/calendario.php"> website </a> of the University of Pisa, where you have to register to participate in the exam.
 
 - 09/11/2026, room D3 (Polo Fibonacci):  MidTerm <a href="https://www.dropbox.com/scl/fi/mz07i9l9rj6mej5rmbj22/AE_261109-Midterm.pdf?rlkey=tqjzqu4e4nwi04t8bsn484hca&dl=0">text</a>.
-- **/12/2026:  FinalTerm <a href="">text</a>, <a href="">solution</a>.
+- 15/12/2026, room E (9-11):  FinalTerm <a href="">text</a>.
 - **/01/2027, start at 9:00: <a href="">text</a>, <a href="">solution</a>.
 
 
@@ -265,7 +265,7 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">00/12/26, at 00:00, room **** (Polo Fibonacci)</th>
+      <th scope="row">15/12/26, at 00:00, room **** (Polo Fibonacci)</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
