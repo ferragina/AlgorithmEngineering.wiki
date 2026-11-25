@@ -50,6 +50,8 @@ The content of the course will be covered mostly by the book published by *Cambr
 
 If you wish to practice on the exercise part of the exam, here is a <a href="https://www.dropbox.com/scl/fi/taudqp5f850zkbzy5eob3/esami-ALE.zip?rlkey=0n15lvibio1cduhfvbprybhl1&dl=0">zipped file</a> containing previous exercises.
 
+If you missed some lectures, you can watch these videos that were taken from the course offered during the COVID period. Please, note that not all content of those videos has been offered this year, too.
+
 ## Lectures
 
 The lectures below also include some additional material; we recommend it for students aiming for high rankings.
