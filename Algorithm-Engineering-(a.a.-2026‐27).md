@@ -230,6 +230,11 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
+      <th scope="row">25/11/26</th>
+      <td>The case of Columnar and Graph DBs: algorithm engineering at an Italian company.  </td>
+      <td></td>
+</tr>
+<tr>
       <th scope="row">/11/26</th>
       <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational infeasibility of simple uniform hashing.</td>
       <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
