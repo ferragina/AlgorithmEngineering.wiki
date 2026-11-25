@@ -50,7 +50,7 @@ The content of the course will be covered mostly by the book published by *Cambr
 
 If you wish to practice on the exercise part of the exam, here is a <a href="https://www.dropbox.com/scl/fi/taudqp5f850zkbzy5eob3/esami-ALE.zip?rlkey=0n15lvibio1cduhfvbprybhl1&dl=0">zipped file</a> containing previous exercises.
 
-If you missed some lectures, you can watch these videos that were taken from the course offered during the COVID period. Please, note that not all content of those videos has been offered this year, too.
+If you missed some lectures, you can watch <a href="https://www.dropbox.com/scl/fi/80nbggv66999ifrdb3u1x/VideoLectures-AlgEng.zip?rlkey=vhhlior72glg4wy9qf5baai13&dl=0">these videos</a> that were taken from the course offered during the COVID period. Please, note that not all content of those videos has been offered this year, too.
 
 ## Lectures
 
