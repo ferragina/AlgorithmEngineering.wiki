@@ -232,7 +232,7 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row">25/11/26</th>
       <td>The case of Columnar and Graph DBs: algorithm engineering at an Italian company.  </td>
-      <td></td>
+      <td><a href="https://www.dropbox.com/scl/fi/tmivaal4xcn8tcbv64i11/Seminario_UNIPI_25-11-2026_EN.pptx?rlkey=q0p8w0gzuz7tbs4ojc3syivv5&dl=0">Slides</a></td>
 </tr>
 <tr>
       <th scope="row">/11/26</th>
