@@ -237,24 +237,14 @@ The lectures below also include some additional material; we recommend it for st
       <td><a href="https://www.dropbox.com/scl/fi/aafvleddfwwlo4t0tmgj7/Seminario_UNIPI_25-11-2026_EN.pdf?rlkey=i1myygg2hnbbvt9za59d76apn&dl=0">Slides</a></td>
 </tr>
 <tr>
-      <th scope="row">/11/26</th>
-      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational infeasibility of simple uniform hashing.</td>
-      <td>Chap. 8 (i.e. 8.1 and 8.2) </td>
+      <th scope="row">30/11/26</th>
+      <td>Hashing and hash tables: the dictionary problem, direct addressing, hashing with chaining, time and space complexity. Computational infeasibility of simple uniform hashing. Universal hashing (definition and properties). One example of universal hash functions, with correctness proof. Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. </td>
+      <td>Sez. 8.1, 8.2, and 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
 </tr>
 <tr>
-      <th scope="row">//26</th>
-      <td>Universal hashing (definition and properties). One example of Universal nash functions, with correctness proof. </td>
-      <td>Sect. 8.3, study all theorems with proof, except Theo 8.3 without proof (only the statement).</td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Other two examples of universal hash functions, without correctness proof. The "power of two choices" result. Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
+      <th scope="row">01/12/26</th>
+      <td> Cuckoo hashing: definition, operations, time/space complexity and an example.</td>
       <td>Sect 8.5.</td>
-</tr>
-<tr>
-      <th scope="row">//26</th>
-      <td>Cuckoo hashing (with proofs).</td>
-      <td></td>
 </tr>
 <tr>
       <th scope="row">/11/26</th>
