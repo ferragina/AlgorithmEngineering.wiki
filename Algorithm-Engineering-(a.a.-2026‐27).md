@@ -247,18 +247,18 @@ The lectures below also include some additional material; we recommend it for st
       <td>Sect 8.5.</td>
 </tr>
 <tr>
-      <th scope="row">/11/26</th>
-      <td>Minimal ordered perfect hashing: definition, properties, construction, space, and time complexity. Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs).</td>
+      <th scope="row">02/12/26</th>
+      <td>Bloom Filter: properties, construction, query and insertion operations, error estimation (with proofs). Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error.</td>
       <td>Sect. 8.6 and 8.7 (extra is 8.7.1, Lower bound on BF space; don't do compressed BF)</td>
 </tr>
 <tr>
-      <th scope="row">/11/26</th>
-      <td>Discussion on the probability of error in BF. Application of Bloom Filters to DBs, search engines, and P2P. Spectral Bloom Filter and its probability of error. Prefix-free codes, the notion of entropy. Shannon's Theorem and optimal codes.  </td>
+      <th scope="row">07/12/26</th>
+      <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
-      <th scope="row">/11/26</th>
-      <td>Exercises </td>
+      <th scope="row">09/12/26</th>
+      <td>Exercises</td>
       <td></td>
 </tr>
 <tr>
