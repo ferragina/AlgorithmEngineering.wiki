@@ -262,7 +262,7 @@ The lectures below also include some additional material; we recommend it for st
       <td></td>
 </tr>
 <tr>
-      <th scope="row">15/12/26, at 00:00, room **** (Polo Fibonacci)</th>
+      <th scope="row">15/12/26, at 09:00, room E (Polo Fibonacci)</th>
       <td>Final term exam</td>
       <td></td>
 </tr>
