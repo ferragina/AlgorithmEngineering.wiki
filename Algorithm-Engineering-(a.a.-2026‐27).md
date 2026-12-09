@@ -254,7 +254,7 @@ The lectures below also include some additional material; we recommend it for st
 <tr>
       <th scope="row">07/12/26</th>
       <td>Exercises</td>
-      <td></td>
+      <td><a href="https://teams.microsoft.com/l/meetingrecap?driveId=b%21WgdwIj1ERUy-X4CChcU8a3YfTRlOOrVNi6wrno9aS2zUBYAa5JFYQ5LFxCm967Op&driveItemId=01VEJ5RKBWMPHLRT7K35AZQ34WY6FQDNSC&sitePath=https%3A%2F%2Funipiit.sharepoint.com%2Fsites%2Fa__td_71303%2FShared+Documents%2FGeneral%2FRecordings%2FLezione+del+7-12-2026-20261207_090632-Registrazione+della+riunione.mp4%3Fweb%3D1&fileUrl=https%3A%2F%2Funipiit.sharepoint.com%2Fsites%2Fa__td_71303%2FShared+Documents%2FGeneral%2FRecordings%2FLezione+del+7-12-2026-20261207_090632-Registrazione+della+riunione.mp4%3Fweb%3D1&threadId=19%3AqcL7SRIi6jP-4hakir9uZ0ISFkjN2P-FQsp8AkBPw_I1%40thread.tacv2&organizerId=ed844c80-4788-4df8-9c12-8134bcd3e48c&tenantId=c7456b31-a220-47f5-be52-473828670aa1&callId=756efde4-de61-4e2f-aa3a-3ee26ca6ddfe&threadType=space&meetingType=Unknown&channelType=Standard&replyChainId=1796630420137&subType=RecapSharingLink_RecapChiclet&recapType=RecordingAndTranscript">Link to video-lecture</a></td>
 </tr>
 <tr>
       <th scope="row">09/12/26</th>
